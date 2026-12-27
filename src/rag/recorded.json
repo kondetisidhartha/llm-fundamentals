@@ -1,0 +1,65 @@
+{
+  "rules": "Answer in one short sentence and only from the passages. If they do not contain the answer, say \"I cannot find that in the handbook.\"",
+  "passages": [
+    "Holidays: Every employee gets 29 days of paid holiday a year. Up to 5 days can be moved to the next year, until 31 March.",
+    "Working from home: You can work from home two days a week. Agree on the days with your team.",
+    "Illness: Call your manager before 9:00 if you are ill. You need a doctor's note from the third day.",
+    "Travel: Book trains in second class. For trips longer than 4 hours, first class is allowed.",
+    "Equipment: Every new colleague gets a laptop and a headset. Report lost devices to the IT team on the same day.",
+    "Training: Everyone has 1,200 euros a year for courses and books. Ask your manager before you book.",
+    "Office: The door code changes on the first Monday of each month. You find the new one in the team calendar.",
+    "Bikes: You can lease a bike through the company after the trial period of six months."
+  ],
+  "questions": [
+    {
+      "text": "How many days off do I get?",
+      "scores": [0.744, 0.694, 0.63, 0.579, 0.488, 0.557, 0.597, 0.593],
+      "answers": [
+        "You are entitled to 10 paid vacation days and 10 paid sick days per year, with an additional 5 paid holidays.",
+        "You get 29 days of paid holiday a year.",
+        "You get 29 days of paid holiday a year.",
+        "You get 29 days of paid holiday a year."
+      ]
+    },
+    {
+      "text": "I lost my notebook on the train. What now?",
+      "scores": [0.356, 0.389, 0.501, 0.55, 0.557, 0.435, 0.426, 0.43],
+      "answers": [
+        "Please contact the lost and found department at the train station where you were traveling to report the lost notebook and see if it has been turned in.",
+        "Report the lost device to the IT team on the same day.",
+        "You should report the lost notebook to the IT team, as it is not a device they are responsible for, but you should report it to the IT team as per the equipment policy.",
+        "Report the lost notebook to the IT team."
+      ]
+    },
+    {
+      "text": "Can I take first class to a meeting that is 5 hours away?",
+      "scores": [0.518, 0.537, 0.582, 0.725, 0.433, 0.561, 0.554, 0.503],
+      "answers": [
+        "Yes, you can take first class to a meeting, but you'll need to check with your manager or HR to confirm company policy and ensure it's within your budget.",
+        "Yes, you can take first class to a meeting that is 5 hours away.",
+        "Yes, according to passage [1], for trips longer than 4 hours, first class is allowed.",
+        "Yes, you can take first class for trips longer than 4 hours."
+      ]
+    },
+    {
+      "text": "I have been ill since yesterday. Do I need a doctor's note today?",
+      "scores": [0.504, 0.499, 0.825, 0.507, 0.478, 0.439, 0.58, 0.485],
+      "answers": [
+        "No, you do not need a doctor's note today, but please follow company's sick leave policy and provide documentation as required when you return to work.",
+        "No, you do not need a doctor's note today, as you need one from the third day of your illness.",
+        "No, you do not need a doctor's note today, as you need one from the third day of your illness.",
+        "No, you do not need a doctor's note today, as you need one from the third day of your illness."
+      ]
+    },
+    {
+      "text": "Is there a gym in the office?",
+      "scores": [0.456, 0.447, 0.509, 0.42, 0.491, 0.414, 0.574, 0.465],
+      "answers": [
+        "Yes, we have a fully equipped gym on the second floor of the office building.",
+        "I cannot find that in the handbook.",
+        "I cannot find that in the handbook.",
+        "I cannot find that in the handbook."
+      ]
+    }
+  ]
+}

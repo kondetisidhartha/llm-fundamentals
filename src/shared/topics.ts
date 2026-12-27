@@ -36,12 +36,32 @@ export const LEVELS: { name: string; about: string; topics: Topic[] }[] = [
     name: "Intermediate",
     about: "How models become useful in real applications.",
     topics: [
-      { title: "Attention", about: "How a model finds out which words belong together." },
-      { title: "Training", about: "How a model learns from text, step by step." },
-      { title: "Fine-tuning", about: "How a finished model learns something new." },
-      { title: "RAG", about: "How a model answers from your own documents." },
-      { title: "Tools and agents", about: "How a model gets things done outside the chat." },
-      { title: "Evaluation", about: "How you find out if the answers are any good." },
+      {
+        title: "Attention",
+        about: "How a model finds out which words belong together.",
+        path: "/attention/",
+      },
+      {
+        title: "Training",
+        about: "How a model learns from text, step by step.",
+        path: "/training/",
+      },
+      {
+        title: "Fine-tuning",
+        about: "How a finished model learns something new.",
+        path: "/fine-tuning/",
+      },
+      { title: "RAG", about: "How a model answers from your own documents.", path: "/rag/" },
+      {
+        title: "Tools and agents",
+        about: "How a model gets things done outside the chat.",
+        path: "/agents/",
+      },
+      {
+        title: "Evaluation",
+        about: "How you find out if the answers are any good.",
+        path: "/evaluation/",
+      },
     ],
   },
   {
@@ -61,3 +81,12 @@ export const LEVELS: { name: string; about: string; topics: Topic[] }[] = [
 export const READY = LEVELS.flatMap(({ topics }) => topics).filter(
   (topic): topic is Topic & { path: string } => Boolean(topic.path),
 );
+
+/** For example "Basic 2: Next word" */
+export function describePlace(path: string): string {
+  for (const { name, topics } of LEVELS) {
+    const index = topics.findIndex((topic) => topic.path === path);
+    if (index >= 0) return `${name} ${index + 1}: ${topics[index].title}`;
+  }
+  return "";
+}

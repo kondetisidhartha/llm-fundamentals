@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Interview, type Question } from "./Interview";
 import { Footer, Header } from "./Layout";
-import { READY } from "./topics";
+import { describePlace, READY } from "./topics";
 
 type Section = { id: string; label: string; title: string; content: ReactNode };
 
@@ -13,11 +13,12 @@ type Props = {
   sections: Section[];
   questions: Question[];
   code: string;
+  project?: { name: string; about: string; url: string }; // My own project about this topic
 };
 
 /** Every topic has the same order: explanation, things to try, interview questions and Python. */
 export function TopicPage(props: Props) {
-  const { path, headline, headlineText, lead, questions, code } = props;
+  const { path, headline, headlineText, lead, questions, code, project } = props;
   const place = READY.findIndex((topic) => topic.path === path);
   const [previous, next] = [READY[place - 1], READY[place + 1]];
   const interview: Section = {
@@ -27,6 +28,17 @@ export function TopicPage(props: Props) {
     content: (
       <>
         <Interview questions={questions} />
+        {project && (
+          <>
+            <h3>Where I used this</h3>
+            <p>
+              <a className="link" href={project.url}>
+                {project.name}
+              </a>
+              : {project.about}
+            </p>
+          </>
+        )}
         <h3>The same in Python</h3>
         <pre>
           <code>{code}</code>
@@ -41,9 +53,7 @@ export function TopicPage(props: Props) {
       <Header sections={sections} />
       <div className="hero">
         <div className="wrap">
-          <p>
-            Basic {place + 1}: {READY[place].title}
-          </p>
+          <p>{describePlace(path)}</p>
           <h1 aria-label={headlineText}>{headline}</h1>
           <p className="lead">{lead}</p>
         </div>

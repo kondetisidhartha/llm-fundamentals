@@ -10,6 +10,8 @@
   --link: light-dark(#3f53ac, #c6d2ff);
   --soft: light-dark(#f3f5ff, #212840);
   --bar: #1a2340;
+  --line-0: light-dark(#3f53ac, #c6d2ff);
+  --line-1: light-dark(#c2571a, #ffb454);
   --good: light-dark(#1f7a4d, #7fe0ab);
   --bad: light-dark(#a02c2c, #ffb0a8);
 }
@@ -844,6 +846,281 @@ pre.wrapped {
 
 .bad {
   color: var(--bad);
+}
+
+/* Charts */
+.chart {
+  margin: 0;
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: 15rem;
+  border-bottom: 1px solid var(--muted);
+  border-left: 1px solid var(--muted);
+}
+
+.chart polyline {
+  fill: none;
+  stroke-width: 2.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart .line-0 {
+  stroke: var(--line-0);
+}
+.chart .line-1 {
+  stroke: var(--line-1);
+}
+
+.chart .marked {
+  stroke: var(--muted);
+  stroke-dasharray: 4;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.6rem;
+  margin-top: 0.7rem;
+}
+
+.chart i {
+  display: inline-block;
+  width: 1.2rem;
+  height: 0.25rem;
+  margin-right: 0.2rem;
+  vertical-align: middle;
+}
+
+.chart .key-0 {
+  background: var(--line-0);
+}
+.chart .key-1 {
+  background: var(--line-1);
+}
+
+.notes p + p {
+  margin-top: 0.8rem;
+}
+
+.notes.split p + p {
+  margin-top: 0;
+}
+
+.link {
+  color: var(--link);
+  font-weight: 600;
+}
+
+.flow.wide {
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+/* Attention */
+.looks {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0.5rem;
+}
+
+.looks button {
+  padding: 0.25rem 0.8rem;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, light-dark(#ffb454, #a35c00) var(--share), var(--card));
+  color: var(--strong);
+  font: inherit;
+  cursor: pointer;
+}
+
+.looks button:hover,
+.looks button[aria-pressed="true"] {
+  border-color: var(--link);
+}
+
+.looks button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.looks .extra {
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.sums li {
+  margin-bottom: 0.6rem;
+}
+
+@media (max-width: 45rem) {
+  .grid {
+    font-size: 0.85rem;
+  }
+
+  .grid :is(th, td) {
+    min-width: 0;
+    padding: 0.2rem;
+  }
+}
+
+.grid {
+  border-spacing: 0.25rem;
+  text-align: center;
+}
+
+.grid th {
+  padding: 0.2rem 0.5rem;
+  color: var(--strong);
+}
+
+.grid td {
+  min-width: 2.2rem;
+  height: 2.4rem;
+  border-radius: 0.3rem;
+}
+
+.grid tbody td {
+  background: var(--soft);
+}
+
+.grid tbody .seen {
+  background: #b8f2d0;
+  color: #1a2340;
+}
+
+/* Fine-tuning */
+.samples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.sample {
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.9rem 1.1rem;
+  border: 2px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--soft);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sample:hover:enabled {
+  border-color: var(--link);
+}
+
+.sample.found {
+  border-color: var(--good);
+}
+
+.sample.fine {
+  border-color: var(--bad);
+}
+
+.sample small {
+  font-size: 0.95rem;
+}
+
+/* RAG */
+.pieces-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.3rem;
+}
+
+.pieces-list li {
+  max-width: 34rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  color: #1a2340;
+}
+
+/* Agents */
+.chat code {
+  overflow-wrap: anywhere;
+}
+
+.chat .step-result {
+  justify-self: end;
+  background: #b8f2d0;
+  color: #1a2340;
+}
+
+.chat .step-result strong,
+.chat .step-refused strong,
+.chat .step-approval strong {
+  color: inherit;
+}
+
+.chat .step-refused,
+.chat .step-approval {
+  justify-self: end;
+  background: #ffd6a5;
+  color: #1a2340;
+}
+
+.input-about {
+  display: block;
+}
+
+.stage.note {
+  min-height: 0;
+  font-size: 1.08rem;
+}
+
+/* Evaluation */
+.big.score {
+  min-height: 0;
+  margin-top: 1rem;
+}
+
+.scroll {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+.results {
+  width: 100%;
+  min-width: 42rem;
+  border-collapse: collapse;
+}
+
+.results th {
+  color: var(--strong);
+  text-align: left;
+}
+
+.results th,
+.results td {
+  padding: 0.5rem 0.8rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.range {
+  position: relative;
+  height: 1.2rem;
+  margin-top: 1.3rem;
+  border-radius: 0.6rem;
+  background: var(--soft);
+}
+
+.range span {
+  position: absolute;
+  inset-block: 0;
+  border-radius: inherit;
+  background: light-dark(#7385d6, #c6d2ff);
 }
 
 /* Interview */
