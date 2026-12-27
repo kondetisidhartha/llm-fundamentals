@@ -35,7 +35,8 @@ h1,
 h2,
 h3,
 p,
-ul {
+ul,
+ol {
   margin: 0;
 }
 
@@ -45,7 +46,8 @@ strong {
   color: var(--strong);
 }
 
-ul {
+ul,
+ol {
   padding: 0;
   list-style: none;
 }
@@ -85,8 +87,9 @@ header.bar {
   padding-block: 0.9rem;
 }
 
-.bar strong {
+.bar .home {
   color: #fff;
+  font-weight: 700;
 }
 
 .bar nav {
@@ -138,7 +141,7 @@ section {
   scroll-margin-top: 1.5rem;
 }
 
-main {
+main.wrap {
   padding-bottom: 5rem;
 }
 
@@ -262,6 +265,81 @@ button:disabled {
 .button:disabled,
 .chip:disabled {
   opacity: 0.5;
+}
+
+/* Explanation */
+.text {
+  max-width: 46rem;
+  font-size: 1.12rem;
+}
+
+.text p + p {
+  margin-top: 1rem;
+}
+
+.flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.flow li {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: var(--card);
+}
+
+.flow small {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--muted);
+}
+
+.flow b {
+  color: var(--strong);
+  font-size: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+/* Start page */
+.topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.2rem;
+}
+
+.topic {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+}
+
+a.topic:hover {
+  border-color: var(--link);
+}
+
+.topic h3 {
+  margin: 0.3rem 0 0.5rem;
+  font-size: 1.35rem;
+}
+
+.topic span {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: var(--link);
+  font-weight: 600;
+}
+
+a.topic:hover span {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.planned {
+  border-style: dashed;
+  background: none;
 }
 
 /* Tokens */

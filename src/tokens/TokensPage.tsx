@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import code from "../../python/tokens.py?raw";
+import { Footer, Header } from "../Layout";
+import { Explanation } from "./Explanation";
 import { Interview } from "./Interview";
 import { Languages } from "./Languages";
 import { MergeMachine } from "./MergeMachine";
@@ -10,6 +12,7 @@ import { Strawberry } from "./Strawberry";
 import { useTokenizer } from "./useTokenizer";
 
 const SECTIONS = [
+  ["what", "What it is"],
   ["play", "Play"],
   ["guess", "Guess"],
   ["build", "Build"],
@@ -23,18 +26,7 @@ export function TokensPage() {
   const title = "LLMs don't read words";
   return (
     <>
-      <header className="bar">
-        <div className="wrap">
-          <strong>LLM Fundamentals</strong>
-          <nav aria-label="Sections">
-            {SECTIONS.map(([id, label]) => (
-              <a key={id} href={`#${id}`}>
-                {label}
-              </a>
-            ))}
-          </nav>
-        </div>
-      </header>
+      <Header sections={SECTIONS} />
 
       <div className="hero">
         <div className="wrap">
@@ -56,6 +48,9 @@ export function TokensPage() {
             page.
           </p>
         )}
+        <Section id="what" title="What is a token?">
+          <Explanation tokenizer={tokenizer} />
+        </Section>
         <Section id="play" title="See your own text as tokens">
           <Playground tokenizer={tokenizer} />
         </Section>
@@ -80,12 +75,7 @@ export function TokensPage() {
         </Section>
       </main>
 
-      <footer className="bar">
-        <div className="wrap">
-          <span>Built by Sidhartha Kondeti</span>
-          <a href="https://github.com/kondetisidhartha/llm-fundamentals">Code</a>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }

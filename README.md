@@ -2,6 +2,8 @@
 
 Play with the ideas behind large language models instead of only reading about them.
 
+The start page lists the topics. Each one begins with a short explanation, followed by things to try.
+
 ## Topic 1: Tokens
 
 - **Play:** type any text and see its real tokens and their numbers.
@@ -39,6 +41,7 @@ npm test
 ## Folders
 
 ```
+src/home/     The start page
 src/tokens/   The page about tokens
 python/       The Python examples that the page shows
 ```

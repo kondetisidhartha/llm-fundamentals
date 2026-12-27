@@ -3,5 +3,9 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
-  build: { chunkSizeWarningLimit: 2500 }, // The list of 200,000 tokens is large and loads separately.
+  appType: "mpa",
+  build: {
+    chunkSizeWarningLimit: 2500, // The list of 200,000 tokens is large and loads separately.
+    rolldownOptions: { input: ["index.html", "tokens/index.html"] }, // One file for every topic
+  },
 });
