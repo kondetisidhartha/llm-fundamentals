@@ -31,6 +31,12 @@ def chat(messages: list[dict], length: int = 160) -> str:
     return post("chat", {"messages": messages, "options": options})["message"]["content"].strip()
 
 
+def answer_with_tools(messages: list[dict], tools: list[dict]) -> dict:
+    """The next message of the model: either a text or calls of tools."""
+    options = {"num_predict": 200, "temperature": 0, "seed": 1}
+    return post("chat", {"messages": messages, "tools": tools, "options": options})["message"]
+
+
 def save(topic: str, data: object) -> None:
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (SOURCE / topic / "recorded.json").write_text(text + "\n")

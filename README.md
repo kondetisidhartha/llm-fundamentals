@@ -2,7 +2,7 @@
 
 Play with the ideas behind large language models instead of only reading about them.
 
-The start page lists the topics in three levels: Basic, Intermediate and Advanced. The Basic level is ready.
+The start page lists the topics in three levels: Basic, Intermediate and Advanced. Basic and Intermediate are ready.
 Every topic has the same order: a short explanation, things to try, interview questions and a Python example.
 
 | Basic              | What you can try                                                      |
@@ -12,6 +12,15 @@ Every topic has the same order: a short explanation, things to try, interview qu
 | **Embeddings**     | Explore a map of words, search by meaning                             |
 | **Context window** | Make a model forget, see why long chats get expensive                 |
 | **Prompts**        | Build a prompt part by part and check the answers                     |
+
+| Intermediate         | What you can try                                                               |
+| -------------------- | ------------------------------------------------------------------------------ |
+| **Attention**        | See which words a real model connects, calculate attention by hand             |
+| **Training**         | Train a tiny language model in the browser                                     |
+| **Fine-tuning**      | Teach it something new and see what it forgets, find bad training examples     |
+| **RAG**              | Compare answers with and without documents, cut a text into chunks             |
+| **Tools and agents** | Follow an agent step by step and see how a check in code stops a wrong answer  |
+| **Evaluation**       | Compare two prompts, test a model as a judge, see how many test cases you need |
 
 Built with React and TypeScript. Everything runs in the browser, without a server or an API key.
 
@@ -49,8 +58,8 @@ python/record/   Records the predictions, embeddings and answers
 
 ## Real data
 
-The predictions and answers were recorded with Llama 3.2 (3B) in [Ollama](https://ollama.com), and the embeddings
-with [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5). To record them again, start Ollama and run the
+The predictions, tool calls and answers were recorded with Llama 3.2 (3B) in [Ollama](https://ollama.com), the embeddings
+and the attention with [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5). To record them again, start Ollama and run the
 scripts in `python/record/`.
 
 The tokens come from [gpt-tokenizer](https://github.com/niieani/gpt-tokenizer), a JavaScript version of OpenAI's

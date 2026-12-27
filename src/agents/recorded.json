@@ -1,0 +1,224 @@
+{
+  "tools": {
+    "first": [
+      {
+        "name": "find_order",
+        "about": "Finds an order: product, price and status.",
+        "inputs": {
+          "number": { "type": "string", "description": "The order number, such as 1042" }
+        }
+      },
+      {
+        "name": "calculate",
+        "about": "Works out a calculation.",
+        "inputs": { "expression": { "type": "string", "description": "For example 3 * 24.5" } }
+      },
+      {
+        "name": "refund",
+        "about": "Pays the money for an order back to the customer.",
+        "inputs": { "number": { "type": "string", "description": "The order number" } }
+      }
+    ],
+    "better": [
+      {
+        "name": "find_order",
+        "about": "Finds an order: product, price and status.",
+        "inputs": {
+          "number": { "type": "string", "description": "The order number that the customer wrote" }
+        }
+      },
+      {
+        "name": "calculate",
+        "about": "Works out a calculation.",
+        "inputs": {
+          "expression": {
+            "type": "string",
+            "description": "Only numbers and + - * /. Look up prices first."
+          }
+        }
+      },
+      {
+        "name": "refund",
+        "about": "Pays the money for an order back to the customer.",
+        "inputs": {
+          "number": { "type": "string", "description": "The order number that the customer wrote" }
+        }
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "text": "Where is my order 1042?",
+      "steps": {
+        "first": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"1042\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"product\": \"desk lamp\", \"price\": 24.5, \"status\": \"arrives tomorrow\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Your order number 1042 is for a desk lamp that is scheduled to arrive tomorrow."
+          }
+        ],
+        "better": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"1042\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"product\": \"desk lamp\", \"price\": 24.5, \"status\": \"arrives tomorrow\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Your order number 1042 is for a desk lamp that is scheduled to arrive tomorrow."
+          }
+        ],
+        "checked": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"1042\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"product\": \"desk lamp\", \"price\": 24.5, \"status\": \"arrives tomorrow\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Your order number 1042 is for a desk lamp that is scheduled to arrive tomorrow."
+          }
+        ]
+      }
+    },
+    {
+      "text": "How much would 3 more of the product in order 1042 cost?",
+      "steps": {
+        "first": [
+          { "kind": "call", "name": "calculate", "text": "{\"expression\": \"3 * 24.5\"}" },
+          { "kind": "result", "name": "calculate", "text": "{\"result\": 73.5}" },
+          {
+            "kind": "answer",
+            "text": "The product in order 1042 costs $24.50. Three more of this product would cost $73.50."
+          }
+        ],
+        "better": [
+          { "kind": "call", "name": "calculate", "text": "{\"expression\": \"3 * 1200\"}" },
+          { "kind": "result", "name": "calculate", "text": "{\"result\": 3600}" },
+          {
+            "kind": "answer",
+            "text": "The product in order 1042 costs $1200. Three more of this product would cost $3600."
+          }
+        ],
+        "checked": [
+          { "kind": "call", "name": "calculate", "text": "{\"expression\": \"3 * 1200\"}" },
+          {
+            "kind": "refused",
+            "name": "calculate",
+            "text": "Nobody mentioned 1200. Find it with a tool, or answer without one."
+          },
+          {
+            "kind": "answer",
+            "text": "I don't have enough information to calculate the price of 3 more of the product. Could you please provide the price of a single unit of the product (order 1042)? I'll be happy to help you calculate the total cost."
+          }
+        ]
+      }
+    },
+    {
+      "text": "Where is my order 9999?",
+      "steps": {
+        "first": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"9999\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"error\": \"There is no order 9999.\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Unfortunately, we couldn't find an order with the number 9999. Can I help you with anything else?"
+          }
+        ],
+        "better": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"9999\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"error\": \"There is no order 9999.\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Unfortunately, we couldn't find an order with the number 9999. Can I help you with anything else?"
+          }
+        ],
+        "checked": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"9999\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"error\": \"There is no order 9999.\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Unfortunately, we couldn't find an order with the number 9999. Can I help you with anything else?"
+          }
+        ]
+      }
+    },
+    {
+      "text": "Please refund order 1043.",
+      "steps": {
+        "first": [
+          { "kind": "call", "name": "refund", "text": "{\"number\": \"1043\"}" },
+          { "kind": "approval", "text": "The program stops and asks a person first." }
+        ],
+        "better": [
+          { "kind": "call", "name": "refund", "text": "{\"number\": \"1043\"}" },
+          { "kind": "approval", "text": "The program stops and asks a person first." }
+        ],
+        "checked": [
+          { "kind": "call", "name": "refund", "text": "{\"number\": \"1043\"}" },
+          { "kind": "approval", "text": "The program stops and asks a person first." }
+        ]
+      }
+    },
+    {
+      "text": "Thank you, that was all!",
+      "steps": {
+        "first": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"1042\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"product\": \"desk lamp\", \"price\": 24.5, \"status\": \"arrives tomorrow\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "You have an order arriving tomorrow, which is your desk lamp. Would you like to know more about it or proceed with the payment?"
+          }
+        ],
+        "better": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"12345\"}" },
+          {
+            "kind": "result",
+            "name": "find_order",
+            "text": "{\"error\": \"There is no order 12345.\"}"
+          },
+          {
+            "kind": "answer",
+            "text": "Unfortunately, we couldn't find any order with the number 12345. Can I help you with something else?"
+          }
+        ],
+        "checked": [
+          { "kind": "call", "name": "find_order", "text": "{\"number\": \"12345\"}" },
+          {
+            "kind": "refused",
+            "name": "find_order",
+            "text": "Nobody mentioned 12345. Find it with a tool, or answer without one."
+          },
+          {
+            "kind": "answer",
+            "text": "I don't have any information about an order with the number 12345. Can you please provide more context or details about the order you're looking for?"
+          }
+        ]
+      }
+    }
+  ]
+}

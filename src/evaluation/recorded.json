@@ -1,0 +1,146 @@
+{
+  "prompts": {
+    "A": "What is this message about: {labels}?\n\nMessage: {message}",
+    "B": "Sort a customer message into one group.\n\ndelivery: where, when or how a parcel arrives\nrefund: the customer wants money back\ntechnical: the website, the app or an email does not work\nother: everything else\n\nAnswer with one word: {labels}.\n\nMessage: {message}\nGroup:"
+  },
+  "cases": [
+    {
+      "message": "Where is my parcel? It should have come on Monday.",
+      "right": "delivery",
+      "answers": {
+        "A": "Based on the message, it appears to be about a delivery issue, specifically a missing parcel.",
+        "B": "delivery"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "I want my money back for the broken lamp.",
+      "right": "refund",
+      "answers": {
+        "A": "This message is about a \"refund\" and is related to a \"delivery\" issue, as the lamp was not delivered as expected (it was broken).",
+        "B": "other"
+      },
+      "judge": "No."
+    },
+    {
+      "message": "The app closes as soon as I open it.",
+      "right": "technical",
+      "answers": {
+        "A": "Based on the message, it appears to be about a technical issue, specifically that the app closes immediately when opened.",
+        "B": "technical."
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "Do you also have shops in Berlin?",
+      "right": "other",
+      "answers": {
+        "A": "This message is about \"other\". It's asking if the company has shops in Berlin, and doesn't mention anything related to delivery, refund, or technical issues.",
+        "B": "other"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "My parcel arrived at the wrong address.",
+      "right": "delivery",
+      "answers": {
+        "A": "Based on the message, the correct categorization would be:\n\n* Delivery: The message is about a parcel that arrived at the wrong address.\n* Refund: This is likely to be a consequence of the wrong delivery, as the person may be requesting a refund.\n* Technical: The issue with the",
+        "B": "delivery"
+      },
+      "judge": "No."
+    },
+    {
+      "message": "I cannot log in, the page says error 500.",
+      "right": "technical",
+      "answers": {
+        "A": "Based on the message, it appears to be about a technical issue, specifically a login problem with an error code (500).",
+        "B": "technical."
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "You charged me twice. Please return one payment.",
+      "right": "refund",
+      "answers": {
+        "A": "This message is about a \"delivery\" issue, specifically a refund, and it's related to a technical problem (the double payment).",
+        "B": "refund"
+      },
+      "judge": "No."
+    },
+    {
+      "message": "Thank you, the chair is great!",
+      "right": "other",
+      "answers": {
+        "A": "This message is about \"other\". The message is a positive review of a chair, but it doesn't mention anything related to delivery, refund, or technical issues.",
+        "B": "other"
+      },
+      "judge": "No."
+    },
+    {
+      "message": "Can you leave the package with my neighbour?",
+      "right": "delivery",
+      "answers": { "A": "This message is about \"delivery\".", "B": "delivery" },
+      "judge": "Yes."
+    },
+    {
+      "message": "I sent the shoes back two weeks ago and still have no money.",
+      "right": "refund",
+      "answers": {
+        "A": "Based on the message, it appears to be about a \"delivery\" issue, specifically a refund. The customer is expressing frustration that they have not received their refund after returning shoes two weeks ago.",
+        "B": "refund"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "The tracking page does not load.",
+      "right": "technical",
+      "answers": {
+        "A": "Based on the message, it appears to be about a technical issue related to tracking, specifically that the tracking page does not load.",
+        "B": "technical"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "Are you hiring at the moment?",
+      "right": "other",
+      "answers": {
+        "A": "This message is about \"other\", as it is related to a job inquiry rather than delivery, refund, or technical issues.",
+        "B": "other"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "My order never came. I don't want it any more, give me my money.",
+      "right": "refund",
+      "answers": {
+        "A": "Based on the message, it appears to be about a \"delivery\" issue, but the customer is also expressing a desire for a \"refund\". The mention of \"technical\" is likely referring to a technical issue with the delivery, such as a problem with the shipping process. The \"other\" category",
+        "B": "refund"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "The password reset email never arrives.",
+      "right": "technical",
+      "answers": {
+        "A": "Based on the message, it appears to be about a technical issue related to a password reset email not being delivered.",
+        "B": "technical"
+      },
+      "judge": "Yes."
+    },
+    {
+      "message": "Can I change the delivery date to Friday?",
+      "right": "delivery",
+      "answers": { "A": "This message is about \"delivery\".", "B": "delivery" },
+      "judge": "Yes."
+    },
+    {
+      "message": "What are your opening hours at Christmas?",
+      "right": "other",
+      "answers": {
+        "A": "This message is about \"other\", as it is inquiring about the store's or business's holiday hours, which is not related to delivery, refund, or technical issues.",
+        "B": "other"
+      },
+      "judge": "Yes."
+    }
+  ]
+}
