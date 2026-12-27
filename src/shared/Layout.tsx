@@ -1,4 +1,6 @@
-export function Header({ sections = [] }: { sections?: string[][] }) {
+type Section = { id: string; label: string };
+
+export function Header({ sections = [] }: { sections?: Section[] }) {
   return (
     <header className="bar">
       <div className="wrap">
@@ -6,7 +8,7 @@ export function Header({ sections = [] }: { sections?: string[][] }) {
           LLM Fundamentals
         </a>
         <nav aria-label="Sections">
-          {sections.map(([id, label]) => (
+          {sections.map(({ id, label }) => (
             <a key={id} href={`#${id}`}>
               {label}
             </a>
