@@ -1,25 +1,10 @@
-import { Footer, Header } from "../Layout";
-
-const TOPICS = [
-  {
-    title: "Tokens",
-    about:
-      "How a model reads your text, and why the same sentence can cost more in another language.",
-    path: "/tokens/",
-  },
-];
-
-const PLANNED = [
-  { title: "Next word", about: "How a model chooses the next word, and what temperature changes." },
-  { title: "Embeddings", about: "How numbers can hold the meaning of a word." },
-  { title: "Attention", about: "How a model finds out which words belong together." },
-  { title: "Context window", about: "What a model can keep in mind, and what drops out." },
-];
+import { Footer, Header } from "../shared/Layout";
+import { LEVELS } from "../shared/topics";
 
 export function HomePage() {
   return (
     <>
-      <Header />
+      <Header sections={LEVELS.map(({ name }) => ({ id: name.toLowerCase(), label: name }))} />
       <div className="hero">
         <div className="wrap">
           <h1>How do large language models work?</h1>
@@ -32,30 +17,36 @@ export function HomePage() {
         </div>
       </div>
       <main className="wrap">
-        <section aria-labelledby="topics-title">
-          <h2 id="topics-title">Topics</h2>
-          <ul className="topics">
-            {TOPICS.map(({ title, about, path }, index) => (
-              <li key={title}>
-                <a className="topic card" href={path}>
-                  <small>Topic {index + 1}</small>
-                  <h3>{title}</h3>
-                  <p>{about}</p>
-                  <span>Start</span>
-                </a>
-              </li>
-            ))}
-            {PLANNED.map(({ title, about }) => (
-              <li key={title}>
-                <div className="topic card planned">
-                  <small>Planned</small>
-                  <h3>{title}</h3>
-                  <p>{about}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
+        {LEVELS.map(({ name, about, topics }) => (
+          <section
+            key={name}
+            id={name.toLowerCase()}
+            aria-labelledby={`${name.toLowerCase()}-title`}
+          >
+            <h2 id={`${name.toLowerCase()}-title`}>{name}</h2>
+            <p className="intro">{about}</p>
+            <ul className="topics">
+              {topics.map(({ title, about, path }, index) => (
+                <li key={title}>
+                  {path ? (
+                    <a className="topic card" href={path}>
+                      <small>{index + 1}</small>
+                      <h3>{title}</h3>
+                      <p>{about}</p>
+                      <span>Start</span>
+                    </a>
+                  ) : (
+                    <div className="topic card planned">
+                      <small>Planned</small>
+                      <h3>{title}</h3>
+                      <p>{about}</p>
+                    </div>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </main>
       <Footer />
     </>

@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Bars } from "../shared/Bars";
 import { countPairs, splitNewWord, train, type Word } from "./merging";
 
 const START = "the thin thing thinks the thick thief is in the thicket";
@@ -63,19 +64,13 @@ export function MergeMachine() {
       <div className="columns">
         <div>
           <h3>Most frequent neighbours</h3>
-          <ul className="bars">
-            {pairs.map(({ left, right, count }) => (
-              <li key={`${left} ${right}`}>
-                <code>
-                  {left}+{right}
-                </code>
-                <span className="track">
-                  <span style={{ width: `${(count / pairs[0].count) * 100}%` }} />
-                </span>
-                {count}×
-              </li>
-            ))}
-          </ul>
+          <Bars
+            bars={pairs.map(({ left, right, count }) => ({
+              label: `${left}+${right}`,
+              value: count,
+              text: `${count}×`,
+            }))}
+          />
         </div>
         <div>
           <h3>Pieces it has learned</h3>

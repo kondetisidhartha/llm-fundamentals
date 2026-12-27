@@ -2,16 +2,16 @@
 
 Play with the ideas behind large language models instead of only reading about them.
 
-The start page lists the topics. Each one begins with a short explanation, followed by things to try.
+The start page lists the topics in three levels: Basic, Intermediate and Advanced. The Basic level is ready.
+Every topic has the same order: a short explanation, things to try, interview questions and a Python example.
 
-## Topic 1: Tokens
-
-- **Play:** type any text and see its real tokens and their numbers.
-- **Guess:** how many tokens does a word have?
-- **Build:** make your own tokenizer, one join at a time.
-- **Compare:** see why the same sentence costs more in another language.
-- **Strawberry:** try to count letters when you only see tokens.
-- **Interview:** common questions with short answers.
+| Basic              | What you can try                                                      |
+| ------------------ | --------------------------------------------------------------------- |
+| **Tokens**         | See the tokens of your own text, build a tokenizer, compare languages |
+| **Next word**      | Change temperature and top-p, write a sentence with the model         |
+| **Embeddings**     | Explore a map of words, search by meaning                             |
+| **Context window** | Make a model forget, see why long chats get expensive                 |
+| **Prompts**        | Build a prompt part by part and check the answers                     |
 
 Built with React and TypeScript. Everything runs in the browser, without a server or an API key.
 
@@ -41,10 +41,17 @@ npm test
 ## Folders
 
 ```
-src/home/     The start page
-src/tokens/   The page about tokens
-python/       The Python examples that the page shows
+src/shared/      What all pages share: layout, quiz, bars, list of topics
+src/<topic>/     One folder for every topic, with its recorded data
+python/          The Python examples that the pages show
+python/record/   Records the predictions, embeddings and answers
 ```
+
+## Real data
+
+The predictions and answers were recorded with Llama 3.2 (3B) in [Ollama](https://ollama.com), and the embeddings
+with [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5). To record them again, start Ollama and run the
+scripts in `python/record/`.
 
 The tokens come from [gpt-tokenizer](https://github.com/niieani/gpt-tokenizer), a JavaScript version of OpenAI's
 [tiktoken](https://github.com/openai/tiktoken).

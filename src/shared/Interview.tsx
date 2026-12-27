@@ -1,9 +1,9 @@
-import { QUESTIONS } from "./content";
+export type Question = { question: string; answer: string };
 
-export function Interview() {
+export function Interview({ questions }: { questions: Question[] }) {
   return (
     <div className="questions">
-      {QUESTIONS.map(({ question, answer }) => (
+      {questions.map(({ question, answer }) => (
         <details key={question}>
           <summary>{question}</summary>
           <p>{answer}</p>

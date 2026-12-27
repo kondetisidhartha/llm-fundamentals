@@ -1,0 +1,27 @@
+{
+  "base": "Look at this email:\n\"Hi, I ordered a coffee machine on 3 December. It arrived yesterday, but the glass is broken and the box was already open. This is the second time! I don't want a new one. Regards, Lena Vogt\"",
+  "parts": {
+    "context": "You help the support team of an online shop. They read hundreds of emails a day.",
+    "task": "Say what went wrong and what the customer wants.",
+    "example": "Example:\nEmail: \"My lamp never came. Please send it again. Tom\"\nAnswer:\nProblem: Lamp not delivered\nWants: New delivery",
+    "format": "Answer in two lines that start with \"Problem:\" and \"Wants:\". Use at most 6 words per line."
+  },
+  "answers": {
+    "": "This email appears to be a complaint from a customer, Lena Vogt, regarding a defective coffee machine that she received. Here's a breakdown of the key points:\n\n1. The customer ordered the coffee machine on December 3rd.\n2. The machine arrived yesterday, but it was damaged (glass is broken) and the box was already open.\n3. This is the second time the customer has received a defective machine.\n4. The customer is requesting a replacement, but specifically states that they do not want a new machine.\n\nThe tone of the email is polite but firm, and the customer is clearly frustrated with the situation. It's likely that the customer expects a resolution or compensation for the defective product.",
+    "context": "This email appears to be a complaint from a customer, Lena Vogt, regarding a recent order of a coffee machine that arrived damaged. The key points from the email are:\n\n* The order was placed on December 3rd\n* The coffee machine arrived yesterday (implying it was received within a short timeframe)\n* The glass is broken and the box was already open\n* This is the second time the order has arrived damaged\n\nThe tone of the email is somewhat frustrated and disappointed, with Lena expressing her dissatisfaction with the product and the handling of her order. She explicitly states that she does not want a new order, suggesting that she would like a resolution or refund instead.",
+    "task": "Based on the email, here's what went wrong and what the customer wants:\n\nWhat went wrong:\n\n* The coffee machine arrived with a broken glass (which was already open, suggesting it was damaged during shipping)\n* This is the second time the machine has arrived in this condition (implying a shipping issue or quality control problem)\n\nWhat the customer wants:\n\n* The customer wants a replacement or a refund, as they do not want a new coffee machine.",
+    "example": "Problem: Coffee machine arrived with broken glass and open box\nWants: Refund or replacement with a new, intact coffee machine",
+    "format": "Problem: Customer received damaged product.\nWants: Refund or replacement offered.",
+    "context+task": "Based on the email, here's what went wrong and what the customer wants:\n\n**What went wrong:**\n\n* The coffee machine arrived with a broken glass and an open box, indicating that the product was damaged during shipping.\n* This is the second time the customer has received a damaged product, suggesting a recurring issue with the shipping process.\n\n**What the customer wants:**\n\n* The customer wants a replacement or a refund for the damaged coffee machine, as they do not want to receive a new one.",
+    "context+example": "Problem: Coffee machine arrived damaged (glass broken, box already open)\nWants: Refund or replacement (not a new one, as mentioned)",
+    "context+format": "Problem: Customer is dissatisfied with product.\nWants: Refund or replacement offered.",
+    "task+example": "Problem: Coffee machine arrived with broken glass and open box (previously received a defective item)\n\nWants: Refund or replacement with a new, intact coffee machine",
+    "task+format": "Problem: Product arrived damaged and open box.\nWants: Refund or replacement with caution.",
+    "example+format": "Problem: Coffee machine arrived broken\nWants: Refund or replacement machine",
+    "context+task+example": "Problem: Coffee machine arrived with broken glass and open box (second time)\n\nWants: Refund or replacement with a new, intact coffee machine",
+    "context+task+format": "Problem: Product arrived damaged and open box.\nWants: Refund or replacement with caution.",
+    "context+example+format": "Problem: Coffee machine arrived broken\nWants: Refund or replacement machine",
+    "task+example+format": "Problem: Coffee machine arrived damaged and open\nWants: Refund or replacement machine",
+    "context+task+example+format": "Problem: Coffee machine arrived damaged and open\nWants: Refund or replacement machine"
+  }
+}

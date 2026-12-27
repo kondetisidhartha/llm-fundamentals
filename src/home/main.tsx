@@ -1,10 +1,4 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { show } from "../shared/show";
 import { HomePage } from "./HomePage";
-import "../style.css";
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <HomePage />
-  </StrictMode>,
-);
+show(<HomePage />);

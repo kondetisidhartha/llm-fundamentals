@@ -1,0 +1,63 @@
+export type Topic = { title: string; about: string; path?: string };
+
+export const LEVELS: { name: string; about: string; topics: Topic[] }[] = [
+  {
+    name: "Basic",
+    about: "What you need to understand every conversation about LLMs.",
+    topics: [
+      {
+        title: "Tokens",
+        about: "How a model reads your text, and why some languages cost more.",
+        path: "/tokens/",
+      },
+      {
+        title: "Next word",
+        about: "How a model chooses what comes next, and what temperature changes.",
+        path: "/next-word/",
+      },
+      {
+        title: "Embeddings",
+        about: "How numbers can hold the meaning of a text.",
+        path: "/embeddings/",
+      },
+      {
+        title: "Context window",
+        about: "What a model can see at once, and what happens when it is full.",
+        path: "/context/",
+      },
+      {
+        title: "Prompts",
+        about: "What makes an answer better, and what a prompt cannot fix.",
+        path: "/prompts/",
+      },
+    ],
+  },
+  {
+    name: "Intermediate",
+    about: "How models become useful in real applications.",
+    topics: [
+      { title: "Attention", about: "How a model finds out which words belong together." },
+      { title: "Training", about: "How a model learns from text, step by step." },
+      { title: "Fine-tuning", about: "How a finished model learns something new." },
+      { title: "RAG", about: "How a model answers from your own documents." },
+      { title: "Tools and agents", about: "How a model gets things done outside the chat." },
+      { title: "Evaluation", about: "How you find out if the answers are any good." },
+    ],
+  },
+  {
+    name: "Advanced",
+    about: "What makes models fast, small and well-behaved.",
+    topics: [
+      { title: "Transformer", about: "All the parts of a model and how they fit together." },
+      { title: "KV cache", about: "Why the first word takes longer than the next ones." },
+      { title: "Quantization", about: "How a large model fits on a small computer." },
+      { title: "LoRA", about: "How to train a model by changing only a few numbers." },
+      { title: "Learning from feedback", about: "How a model learns what people prefer." },
+      { title: "Mixture of experts", about: "Why a model does not always use all of its parts." },
+    ],
+  },
+];
+
+export const READY = LEVELS.flatMap(({ topics }) => topics).filter(
+  (topic): topic is Topic & { path: string } => Boolean(topic.path),
+);

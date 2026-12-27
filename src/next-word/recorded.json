@@ -1,0 +1,2178 @@
+{
+  "predictions": [
+    {
+      "text": "The cat sat on the",
+      "words": [
+        [" mat", 0.3761],
+        [" windows", 0.1716],
+        [" table", 0.0572],
+        [" couch", 0.0542],
+        [" floor", 0.0452],
+        [" wall", 0.0301],
+        [" shelf", 0.0214],
+        [" chair", 0.0197],
+        [" hill", 0.0131],
+        [" fence", 0.0113],
+        [" bed", 0.0071],
+        [" desk", 0.0066],
+        [" window", 0.005],
+        [" fire", 0.0046],
+        [" cat", 0.0043],
+        [" counter", 0.0038],
+        [" edge", 0.0033],
+        [" keyboard", 0.0032],
+        [" sofa", 0.0031],
+        [" mattress", 0.0031]
+      ]
+    },
+    {
+      "text": "The capital of France is",
+      "words": [
+        [" Paris", 0.6157],
+        [" located", 0.0938],
+        [" not", 0.0365],
+        ["...", 0.0359],
+        [" a", 0.0324],
+        [" the", 0.0196],
+        [" where", 0.0146],
+        [" also", 0.0125],
+        [":", 0.0075],
+        [" what", 0.0071],
+        [" known", 0.0068],
+        [" actually", 0.0064],
+        [" often", 0.0052],
+        [",", 0.0045],
+        [":\n", 0.0042],
+        [" officially", 0.004],
+        ["...\n", 0.0038],
+        [" in", 0.0038],
+        [" being", 0.0035],
+        [" situated", 0.003]
+      ]
+    },
+    {
+      "text": "My favourite food is",
+      "words": [
+        [" pizza", 0.2018],
+        ["...", 0.1055],
+        [" a", 0.0962],
+        [" sushi", 0.026],
+        [" pasta", 0.0224],
+        [" Indian", 0.0195],
+        [" chocolate", 0.0182],
+        [" not", 0.0154],
+        [" Chinese", 0.0148],
+        [" fish", 0.0131],
+        [" chicken", 0.013],
+        [" food", 0.0125],
+        [" curry", 0.0125],
+        [" the", 0.0102],
+        [" Italian", 0.0099],
+        [" definitely", 0.0074],
+        [" Pizza", 0.0067],
+        [" Japanese", 0.0059],
+        [" ice", 0.0058],
+        [":", 0.0056]
+      ]
+    },
+    {
+      "text": "Good morning! How are",
+      "words": [
+        [" you", 0.9828],
+        [" your", 0.0108],
+        [" we", 0.0031],
+        [" all", 0.0008],
+        [" the", 0.0007],
+        [" y", 0.0004],
+        [" things", 0.0003],
+        [" everyone", 0.0003],
+        [" my", 0.0001],
+        [" people", 0.0001],
+        [" today", 0.0001],
+        [" those", 0.0001],
+        [" ya", 0.0001],
+        [" our", 0.0],
+        [" ye", 0.0],
+        [" these", 0.0],
+        [" YOU", 0.0],
+        [" they", 0.0],
+        [" some", 0.0],
+        [" Monday", 0.0]
+      ]
+    },
+    {
+      "text": "I opened the box and found",
+      "words": [
+        [" a", 0.3775],
+        [" that", 0.1238],
+        [" it", 0.1008],
+        [" my", 0.0518],
+        [" myself", 0.0498],
+        [" the", 0.0496],
+        ["...", 0.0467],
+        [" an", 0.0151],
+        [" out", 0.0142],
+        [" what", 0.014],
+        [" two", 0.0136],
+        [" nothing", 0.0089],
+        [" this", 0.0089],
+        [" only", 0.0084],
+        [" ", 0.0062],
+        [" exactly", 0.0058],
+        [" not", 0.0058],
+        [" three", 0.0043],
+        [" one", 0.004],
+        [" all", 0.0036]
+      ]
+    }
+  ],
+  "start": "The robot opened the door and",
+  "story": {
+    "The robot opened the door and": [
+      [" stepped", 0.3114],
+      [" walked", 0.1234],
+      [" led", 0.0425],
+      [" let", 0.0349]
+    ],
+    "The robot opened the door and stepped": [
+      [" inside", 0.4278],
+      [" out", 0.2366],
+      [" aside", 0.0906],
+      [" through", 0.0673]
+    ],
+    "The robot opened the door and walked": [
+      [" in", 0.3362],
+      [" into", 0.2989],
+      [" through", 0.1503],
+      [" out", 0.0797]
+    ],
+    "The robot opened the door and led": [
+      [" the", 0.2748],
+      [" me", 0.2049],
+      [" us", 0.1909],
+      [" him", 0.0286]
+    ],
+    "The robot opened the door and let": [
+      [" the", 0.1738],
+      [" me", 0.1488],
+      [" us", 0.1093],
+      [" in", 0.1011]
+    ],
+    "The robot opened the door and stepped inside": [
+      [",", 0.383],
+      [".", 0.3397],
+      [".\n", 0.1037],
+      [" the", 0.0516]
+    ],
+    "The robot opened the door and stepped out": [
+      [" into", 0.4658],
+      [" of", 0.2899],
+      [" onto", 0.1148],
+      [",", 0.0797]
+    ],
+    "The robot opened the door and stepped aside": [
+      [",", 0.5863],
+      [" to", 0.2633],
+      [".", 0.062],
+      [".\n", 0.0208]
+    ],
+    "The robot opened the door and stepped through": [
+      [" it", 0.5984],
+      [",", 0.1512],
+      [" into", 0.096],
+      [" the", 0.0804]
+    ],
+    "The robot opened the door and walked in": [
+      [",", 0.4711],
+      [".", 0.2258],
+      [".\n", 0.1041],
+      ["\n", 0.0446]
+    ],
+    "The robot opened the door and walked into": [
+      [" the", 0.9106],
+      [" a", 0.0659],
+      [" an", 0.0024],
+      ["...", 0.0018]
+    ],
+    "The robot opened the door and walked through": [
+      [" it", 0.7026],
+      [",", 0.1098],
+      [" the", 0.1012],
+      [".", 0.0255]
+    ],
+    "The robot opened the door and walked out": [
+      [" into", 0.4447],
+      [" of", 0.2728],
+      [",", 0.1033],
+      [".", 0.056]
+    ],
+    "The robot opened the door and led the": [
+      [" way", 0.5059],
+      [" group", 0.117],
+      [" team", 0.0398],
+      [" two", 0.0224]
+    ],
+    "The robot opened the door and led me": [
+      [" to", 0.4066],
+      [" into", 0.3493],
+      [" through", 0.0992],
+      [" inside", 0.044]
+    ],
+    "The robot opened the door and led us": [
+      [" into", 0.4],
+      [" to", 0.28],
+      [" through", 0.0868],
+      [" inside", 0.0771]
+    ],
+    "The robot opened the door and led him": [
+      [" into", 0.3943],
+      [" to", 0.279],
+      [" through", 0.0861],
+      [" in", 0.0768]
+    ],
+    "The robot opened the door and let the": [
+      [" human", 0.0436],
+      [" two", 0.0434],
+      [" man", 0.0341],
+      [" group", 0.0332]
+    ],
+    "The robot opened the door and let me": [
+      [" in", 0.6595],
+      [" out", 0.0905],
+      [" through", 0.048],
+      [" pass", 0.0414]
+    ],
+    "The robot opened the door and let us": [
+      [" in", 0.7658],
+      [" out", 0.0818],
+      [" through", 0.0289],
+      [" into", 0.0254]
+    ],
+    "The robot opened the door and let in": [
+      [" a", 0.6052],
+      [" the", 0.3249],
+      [" some", 0.0088],
+      [" two", 0.0054]
+    ],
+    "The robot opened the door and stepped inside,": [
+      [" its", 0.5386],
+      [" revealing", 0.0474],
+      [" a", 0.0441],
+      [" his", 0.0433]
+    ],
+    "The robot opened the door and stepped inside.": [
+      [" It", 0.3472],
+      [" The", 0.2121],
+      [" He", 0.0697],
+      [" As", 0.0326]
+    ],
+    "The robot opened the door and stepped inside.\n": [
+      ["The", 0.2911],
+      ["It", 0.1119],
+      ["A", 0.0448],
+      ["I", 0.0368]
+    ],
+    "The robot opened the door and stepped inside the": [
+      [" room", 0.2019],
+      [" house", 0.0701],
+      [" dim", 0.0421],
+      [" building", 0.0411]
+    ],
+    "The robot opened the door and stepped out into": [
+      [" the", 0.9222],
+      [" a", 0.0613],
+      [" bright", 0.0043],
+      [" sunlight", 0.0017]
+    ],
+    "The robot opened the door and stepped out of": [
+      [" the", 0.9193],
+      [" its", 0.0494],
+      [" his", 0.0072],
+      [" it", 0.0062]
+    ],
+    "The robot opened the door and stepped out onto": [
+      [" the", 0.9771],
+      [" a", 0.0209],
+      [" an", 0.0002],
+      [" its", 0.0002]
+    ],
+    "The robot opened the door and stepped out,": [
+      [" its", 0.3119],
+      [" revealing", 0.1558],
+      [" stretching", 0.0454],
+      [" his", 0.0312]
+    ],
+    "The robot opened the door and stepped aside,": [
+      [" revealing", 0.5116],
+      [" allowing", 0.402],
+      [" its", 0.0137],
+      [" inviting", 0.0088]
+    ],
+    "The robot opened the door and stepped aside to": [
+      [" let", 0.4438],
+      [" allow", 0.2767],
+      [" reveal", 0.2352],
+      [" greet", 0.0057]
+    ],
+    "The robot opened the door and stepped aside.": [
+      [" The", 0.1936],
+      [" \"", 0.1489],
+      [" It", 0.1383],
+      [" A", 0.1098]
+    ],
+    "The robot opened the door and stepped aside.\n": [
+      ["The", 0.2136],
+      ["\"", 0.1008],
+      ["It", 0.0599],
+      ["I", 0.0517]
+    ],
+    "The robot opened the door and stepped through it": [
+      [",", 0.4954],
+      [".", 0.1771],
+      [" into", 0.1547],
+      [".\n", 0.0407]
+    ],
+    "The robot opened the door and stepped through,": [
+      [" its", 0.4011],
+      [" his", 0.0579],
+      [" a", 0.0446],
+      [" revealing", 0.0401]
+    ],
+    "The robot opened the door and stepped through into": [
+      [" the", 0.8176],
+      [" a", 0.1535],
+      [" another", 0.0047],
+      [" an", 0.0041]
+    ],
+    "The robot opened the door and stepped through the": [
+      [" doorway", 0.3707],
+      [" entrance", 0.208],
+      [" threshold", 0.1491],
+      [" portal", 0.0503]
+    ],
+    "The robot opened the door and walked in,": [
+      [" its", 0.5538],
+      [" a", 0.0578],
+      [" his", 0.0273],
+      [" the", 0.0209]
+    ],
+    "The robot opened the door and walked in.": [
+      [" It", 0.3895],
+      [" The", 0.123],
+      [" He", 0.0572],
+      [" I", 0.0531]
+    ],
+    "The robot opened the door and walked in.\n": [
+      ["The", 0.2617],
+      ["It", 0.138],
+      ["I", 0.0577],
+      ["A", 0.0386]
+    ],
+    "The robot opened the door and walked in\n": [
+      ["The", 0.1371],
+      ["A", 0.0946],
+      ["It", 0.0883],
+      ["I", 0.0449]
+    ],
+    "The robot opened the door and walked into the": [
+      [" room", 0.376],
+      [" house", 0.0677],
+      [" dark", 0.0366],
+      [" kitchen", 0.0281]
+    ],
+    "The robot opened the door and walked into a": [
+      [" room", 0.3182],
+      [" dark", 0.0582],
+      [" dim", 0.0437],
+      [" bright", 0.0388]
+    ],
+    "The robot opened the door and walked into an": [
+      [" empty", 0.4068],
+      [" old", 0.1173],
+      [" abandoned", 0.0936],
+      [" office", 0.0452]
+    ],
+    "The robot opened the door and walked into...": [
+      [" (", 0.122],
+      [" well", 0.0767],
+      [" a", 0.0712],
+      [" the", 0.0487]
+    ],
+    "The robot opened the door and walked through it": [
+      [",", 0.4756],
+      [".", 0.2142],
+      [".\n", 0.0605],
+      [" into", 0.0438]
+    ],
+    "The robot opened the door and walked through,": [
+      [" its", 0.473],
+      [" a", 0.0536],
+      [" his", 0.0294],
+      [" the", 0.029]
+    ],
+    "The robot opened the door and walked through the": [
+      [" entrance", 0.1417],
+      [" doorway", 0.0914],
+      [" door", 0.0486],
+      [" room", 0.047]
+    ],
+    "The robot opened the door and walked through.": [
+      [" It", 0.315],
+      [" The", 0.1312],
+      [" I", 0.0661],
+      [" He", 0.0443]
+    ],
+    "The robot opened the door and walked out into": [
+      [" the", 0.9324],
+      [" a", 0.0528],
+      [" bright", 0.0035],
+      [" sunlight", 0.0011]
+    ],
+    "The robot opened the door and walked out of": [
+      [" the", 0.9581],
+      [" its", 0.0103],
+      [" it", 0.0076],
+      [" a", 0.0068]
+    ],
+    "The robot opened the door and walked out,": [
+      [" its", 0.2375],
+      [" revealing", 0.0884],
+      [" a", 0.0316],
+      [" and", 0.0297]
+    ],
+    "The robot opened the door and walked out.": [
+      [" It", 0.357],
+      [" The", 0.1192],
+      [" He", 0.0441],
+      [" I", 0.0435]
+    ],
+    "The robot opened the door and led the way": [
+      [" into", 0.3455],
+      [" to", 0.1212],
+      [" through", 0.1001],
+      [",", 0.0977]
+    ],
+    "The robot opened the door and led the group": [
+      [" into", 0.4086],
+      [" of", 0.3395],
+      [" through", 0.1168],
+      [" to", 0.0477]
+    ],
+    "The robot opened the door and led the team": [
+      [" into", 0.5135],
+      [" through", 0.1786],
+      [" to", 0.1478],
+      [" of", 0.0781]
+    ],
+    "The robot opened the door and led the two": [
+      [" humans", 0.1184],
+      [" men", 0.0666],
+      [" women", 0.0405],
+      [" visitors", 0.0395]
+    ],
+    "The robot opened the door and led me to": [
+      [" a", 0.6351],
+      [" the", 0.3285],
+      [" an", 0.0148],
+      [" my", 0.0076]
+    ],
+    "The robot opened the door and led me into": [
+      [" the", 0.5245],
+      [" a", 0.4448],
+      [" an", 0.0112],
+      ["...", 0.0027]
+    ],
+    "The robot opened the door and led me through": [
+      [" the", 0.4756],
+      [" a", 0.385],
+      [" to", 0.0769],
+      [" it", 0.0318]
+    ],
+    "The robot opened the door and led me inside": [
+      [".", 0.5081],
+      [",", 0.1596],
+      [".\n", 0.1437],
+      [" to", 0.0453]
+    ],
+    "The robot opened the door and led us into": [
+      [" the", 0.5114],
+      [" a", 0.454],
+      [" an", 0.0132],
+      [" our", 0.0036]
+    ],
+    "The robot opened the door and led us to": [
+      [" a", 0.648],
+      [" the", 0.3016],
+      [" an", 0.0194],
+      [" our", 0.0186]
+    ],
+    "The robot opened the door and led us through": [
+      [" the", 0.4349],
+      [" a", 0.406],
+      [" to", 0.0944],
+      [" it", 0.0243]
+    ],
+    "The robot opened the door and led us inside": [
+      [".", 0.5023],
+      [",", 0.1604],
+      [".\n", 0.1446],
+      [" to", 0.0555]
+    ],
+    "The robot opened the door and led him into": [
+      [" the", 0.7123],
+      [" a", 0.2536],
+      [" his", 0.0101],
+      [" an", 0.0072]
+    ],
+    "The robot opened the door and led him to": [
+      [" a", 0.4801],
+      [" the", 0.4694],
+      [" his", 0.0223],
+      [" an", 0.0137]
+    ],
+    "The robot opened the door and led him through": [
+      [" the", 0.6023],
+      [" a", 0.2563],
+      [" to", 0.072],
+      [" it", 0.0238]
+    ],
+    "The robot opened the door and led him in": [
+      [".", 0.3851],
+      [",", 0.1841],
+      [".\n", 0.1553],
+      [" with", 0.0785]
+    ],
+    "The robot opened the door and let the human": [
+      [" in", 0.4193],
+      [" walk", 0.1645],
+      [" through", 0.1327],
+      [" out", 0.0462]
+    ],
+    "The robot opened the door and let the two": [
+      [" humans", 0.122],
+      [" men", 0.0874],
+      [" women", 0.0509],
+      [" people", 0.0443]
+    ],
+    "The robot opened the door and let the man": [
+      [" in", 0.5181],
+      [" walk", 0.1617],
+      [" enter", 0.0766],
+      [" through", 0.0662]
+    ],
+    "The robot opened the door and let the group": [
+      [" of", 0.7673],
+      [" in", 0.0849],
+      [" pass", 0.0458],
+      [" enter", 0.0349]
+    ],
+    "The robot opened the door and let me in": [
+      [".", 0.5017],
+      [".\n", 0.208],
+      [",", 0.1458],
+      ["\n", 0.0419]
+    ],
+    "The robot opened the door and let me out": [
+      [" of", 0.3099],
+      [".", 0.2733],
+      [" into", 0.1305],
+      [".\n", 0.0908]
+    ],
+    "The robot opened the door and let me through": [
+      [".", 0.3741],
+      [",", 0.1594],
+      [" to", 0.1082],
+      [".\n", 0.1045]
+    ],
+    "The robot opened the door and let me pass": [
+      [".", 0.3872],
+      [",", 0.1487],
+      [" through", 0.125],
+      [".\n", 0.1226]
+    ],
+    "The robot opened the door and let us in": [
+      [".", 0.5055],
+      [".\n", 0.2048],
+      [",", 0.1471],
+      ["\n", 0.04]
+    ],
+    "The robot opened the door and let us out": [
+      [" of", 0.3205],
+      [".", 0.2945],
+      [".\n", 0.1041],
+      [",", 0.0942]
+    ],
+    "The robot opened the door and let us through": [
+      [".", 0.3638],
+      [",", 0.1497],
+      [" to", 0.1311],
+      [".\n", 0.1058]
+    ],
+    "The robot opened the door and let us into": [
+      [" the", 0.7678],
+      [" a", 0.1771],
+      [" our", 0.0088],
+      [" an", 0.0073]
+    ],
+    "The robot opened the door and let in a": [
+      [" blast", 0.1873],
+      [" warm", 0.1255],
+      [" bright", 0.055],
+      [" cold", 0.0501]
+    ],
+    "The robot opened the door and let in the": [
+      [" cold", 0.1069],
+      [" warm", 0.0753],
+      [" fresh", 0.0664],
+      [" bright", 0.0445]
+    ],
+    "The robot opened the door and let in some": [
+      [" fresh", 0.4991],
+      [" warm", 0.0872],
+      [" light", 0.0789],
+      [" cool", 0.0451]
+    ],
+    "The robot opened the door and let in two": [
+      [" men", 0.0686],
+      [" people", 0.0668],
+      [" humans", 0.0435],
+      [" young", 0.0411]
+    ],
+    "The robot opened the door and stepped inside, its": [
+      [" bright", 0.3073],
+      [" mechanical", 0.0997],
+      [" sensors", 0.0692],
+      [" advanced", 0.0598]
+    ],
+    "The robot opened the door and stepped inside, revealing": [
+      [" a", 0.8356],
+      [" the", 0.0884],
+      [" an", 0.0214],
+      [" its", 0.0108]
+    ],
+    "The robot opened the door and stepped inside, a": [
+      [" gle", 0.061],
+      [" bright", 0.0591],
+      [" sleek", 0.0588],
+      [" shiny", 0.0268]
+    ],
+    "The robot opened the door and stepped inside, his": [
+      [" bright", 0.3964],
+      [" mechanical", 0.082],
+      [" shiny", 0.0715],
+      [" eyes", 0.0628]
+    ],
+    "The robot opened the door and stepped inside. It": [
+      [" was", 0.6152],
+      [" moved", 0.1232],
+      [" had", 0.0498],
+      [" looked", 0.0318]
+    ],
+    "The robot opened the door and stepped inside. The": [
+      [" room", 0.1229],
+      [" robot", 0.1018],
+      [" air", 0.0672],
+      [" door", 0.0411]
+    ],
+    "The robot opened the door and stepped inside. He": [
+      [" was", 0.5156],
+      [" had", 0.0824],
+      [" looked", 0.033],
+      [" moved", 0.0287]
+    ],
+    "The robot opened the door and stepped inside. As": [
+      [" it", 0.4872],
+      [" he", 0.2221],
+      [" the", 0.1291],
+      [" soon", 0.0472]
+    ],
+    "The robot opened the door and stepped inside.\nThe": [
+      [" robot", 0.4187],
+      [" door", 0.0549],
+      [" room", 0.0184],
+      [" sun", 0.0091]
+    ],
+    "The robot opened the door and stepped inside.\nIt": [
+      [" was", 0.6703],
+      [" moved", 0.055],
+      [" looked", 0.0334],
+      [" had", 0.0332]
+    ],
+    "The robot opened the door and stepped inside.\nA": [
+      [" robot", 0.0425],
+      [" group", 0.0353],
+      [" man", 0.0324],
+      [")", 0.02]
+    ],
+    "The robot opened the door and stepped inside.\nI": [
+      [" think", 0.1149],
+      ["'m", 0.09],
+      [" was", 0.0697],
+      [" can", 0.0665]
+    ],
+    "The robot opened the door and stepped inside the room": [
+      [".", 0.5982],
+      [",", 0.2122],
+      [".\n", 0.0657],
+      [" with", 0.0285]
+    ],
+    "The robot opened the door and stepped inside the house": [
+      [".", 0.5366],
+      [",", 0.2574],
+      [".\n", 0.0949],
+      [" with", 0.0199]
+    ],
+    "The robot opened the door and stepped inside the dim": [
+      ["ly", 0.9962],
+      [" room", 0.0009],
+      [" light", 0.0006],
+      [",", 0.0004]
+    ],
+    "The robot opened the door and stepped inside the building": [
+      [".", 0.5312],
+      [",", 0.2004],
+      [".\n", 0.1003],
+      [" with", 0.0267]
+    ],
+    "The robot opened the door and stepped out into the": [
+      [" bright", 0.6447],
+      [" night", 0.0214],
+      [" sunlight", 0.0197],
+      [" cold", 0.0176]
+    ],
+    "The robot opened the door and stepped out into a": [
+      [" bright", 0.2821],
+      [" world", 0.0597],
+      [" beautiful", 0.0445],
+      [" warm", 0.0302]
+    ],
+    "The robot opened the door and stepped out into bright": [
+      [" sunlight", 0.9354],
+      [" sunshine", 0.0172],
+      [",", 0.0131],
+      [" light", 0.0124]
+    ],
+    "The robot opened the door and stepped out into sunlight": [
+      [".", 0.5442],
+      [",", 0.2223],
+      [".\n", 0.0781],
+      ["\n", 0.0281]
+    ],
+    "The robot opened the door and stepped out of the": [
+      [" vehicle", 0.1125],
+      [" car", 0.1043],
+      [" building", 0.0554],
+      [" room", 0.0456]
+    ],
+    "The robot opened the door and stepped out of its": [
+      [" enclosure", 0.0924],
+      [" charging", 0.0541],
+      [" compartment", 0.0483],
+      [" body", 0.0462]
+    ],
+    "The robot opened the door and stepped out of his": [
+      [" body", 0.0813],
+      [" car", 0.0614],
+      [" home", 0.0336],
+      [" vehicle", 0.0326]
+    ],
+    "The robot opened the door and stepped out of it": [
+      [",", 0.3333],
+      [".", 0.2502],
+      [".\n", 0.0831],
+      [" into", 0.0651]
+    ],
+    "The robot opened the door and stepped out onto the": [
+      [" balcony", 0.0685],
+      [" sidewalk", 0.0587],
+      [" porch", 0.0517],
+      [" stage", 0.0516]
+    ],
+    "The robot opened the door and stepped out onto a": [
+      [" cold", 0.0338],
+      [" platform", 0.0291],
+      [" small", 0.0263],
+      [" large", 0.0252]
+    ],
+    "The robot opened the door and stepped out onto an": [
+      [" empty", 0.1531],
+      [" open", 0.0685],
+      [" old", 0.0434],
+      [" un", 0.0322]
+    ],
+    "The robot opened the door and stepped out onto its": [
+      [" hydraulic", 0.0958],
+      [" mechanical", 0.0869],
+      [" designated", 0.0694],
+      [" platform", 0.0531]
+    ],
+    "The robot opened the door and stepped out, its": [
+      [" mechanical", 0.1769],
+      [" bright", 0.1661],
+      [" metal", 0.1166],
+      [" shiny", 0.0817]
+    ],
+    "The robot opened the door and stepped out, revealing": [
+      [" a", 0.7438],
+      [" the", 0.1507],
+      [" its", 0.023],
+      [" an", 0.0178]
+    ],
+    "The robot opened the door and stepped out, stretching": [
+      [" its", 0.8575],
+      [" his", 0.0963],
+      [" her", 0.0064],
+      [" it", 0.006]
+    ],
+    "The robot opened the door and stepped out, his": [
+      [" bright", 0.2496],
+      [" shiny", 0.1221],
+      [" mechanical", 0.116],
+      [" metallic", 0.0768]
+    ],
+    "The robot opened the door and stepped aside, revealing": [
+      [" a", 0.7804],
+      [" the", 0.1767],
+      [" an", 0.0147],
+      [" two", 0.0062]
+    ],
+    "The robot opened the door and stepped aside, allowing": [
+      [" the", 0.3589],
+      [" me", 0.1219],
+      [" a", 0.0898],
+      [" us", 0.0792]
+    ],
+    "The robot opened the door and stepped aside, its": [
+      [" mechanical", 0.2387],
+      [" bright", 0.148],
+      [" metal", 0.0682],
+      [" metallic", 0.0369]
+    ],
+    "The robot opened the door and stepped aside, inviting": [
+      [" me", 0.238],
+      [" you", 0.174],
+      [" the", 0.1625],
+      [" us", 0.1099]
+    ],
+    "The robot opened the door and stepped aside to let": [
+      [" the", 0.2065],
+      [" me", 0.1973],
+      [" you", 0.1259],
+      [" us", 0.1072]
+    ],
+    "The robot opened the door and stepped aside to allow": [
+      [" the", 0.3469],
+      [" a", 0.1166],
+      [" me", 0.0963],
+      [" us", 0.0681]
+    ],
+    "The robot opened the door and stepped aside to reveal": [
+      [" a", 0.6871],
+      [" the", 0.2113],
+      [" an", 0.0273],
+      [" its", 0.0161]
+    ],
+    "The robot opened the door and stepped aside to greet": [
+      [" the", 0.2753],
+      [" me", 0.1612],
+      [" you", 0.1426],
+      [" us", 0.1226]
+    ],
+    "The robot opened the door and stepped aside. The": [
+      [" robot", 0.0342],
+      [" human", 0.0332],
+      [" door", 0.0247],
+      [" woman", 0.0222]
+    ],
+    "The robot opened the door and stepped aside. \"": [
+      ["Welcome", 0.3853],
+      ["I", 0.0502],
+      ["Hello", 0.0493],
+      ["Please", 0.0438]
+    ],
+    "The robot opened the door and stepped aside. It": [
+      [" was", 0.3685],
+      [" had", 0.0395],
+      [" allowed", 0.0352],
+      [" gest", 0.0334]
+    ],
+    "The robot opened the door and stepped aside. A": [
+      [" young", 0.0676],
+      [" group", 0.0642],
+      [" figure", 0.0488],
+      [" sleek", 0.0446]
+    ],
+    "The robot opened the door and stepped aside.\nThe": [
+      [" robot", 0.3281],
+      [" door", 0.053],
+      [" human", 0.0154],
+      [" man", 0.0119]
+    ],
+    "The robot opened the door and stepped aside.\n\"": [
+      ["Welcome", 0.2663],
+      ["Hello", 0.0902],
+      ["Good", 0.0687],
+      ["Ah", 0.0654]
+    ],
+    "The robot opened the door and stepped aside.\nIt": [
+      [" was", 0.5299],
+      ["'s", 0.0369],
+      [" had", 0.0287],
+      [" wasn", 0.0232]
+    ],
+    "The robot opened the door and stepped aside.\nI": [
+      [" walked", 0.1347],
+      [" stepped", 0.0882],
+      [" was", 0.0781],
+      [" love", 0.0468]
+    ],
+    "The robot opened the door and stepped through it,": [
+      [" its", 0.2526],
+      [" revealing", 0.1218],
+      [" his", 0.0489],
+      [" a", 0.0403]
+    ],
+    "The robot opened the door and stepped through it.": [
+      [" It", 0.2708],
+      [" The", 0.2248],
+      [" As", 0.067],
+      [" He", 0.0562]
+    ],
+    "The robot opened the door and stepped through it into": [
+      [" the", 0.6829],
+      [" a", 0.2692],
+      [" another", 0.0089],
+      [" an", 0.0083]
+    ],
+    "The robot opened the door and stepped through it.\n": [
+      ["The", 0.2441],
+      ["It", 0.1338],
+      ["As", 0.0379],
+      ["A", 0.0338]
+    ],
+    "The robot opened the door and stepped through, its": [
+      [" mechanical", 0.15],
+      [" bright", 0.1462],
+      [" metal", 0.0925],
+      [" sensors", 0.0652]
+    ],
+    "The robot opened the door and stepped through, his": [
+      [" bright", 0.2252],
+      [" mechanical", 0.1144],
+      [" shiny", 0.0744],
+      [" eyes", 0.0687]
+    ],
+    "The robot opened the door and stepped through, a": [
+      [" gle", 0.0519],
+      [" bright", 0.0467],
+      [" mechanical", 0.0319],
+      [" sleek", 0.0293]
+    ],
+    "The robot opened the door and stepped through, revealing": [
+      [" a", 0.8004],
+      [" the", 0.1246],
+      [" an", 0.0251],
+      [" itself", 0.0046]
+    ],
+    "The robot opened the door and stepped through into the": [
+      [" bright", 0.102],
+      [" room", 0.0755],
+      [" dim", 0.0477],
+      [" dark", 0.0457]
+    ],
+    "The robot opened the door and stepped through into a": [
+      [" bright", 0.0943],
+      [" room", 0.077],
+      [" dim", 0.0742],
+      [" large", 0.0648]
+    ],
+    "The robot opened the door and stepped through into another": [
+      [" room", 0.4397],
+      [" world", 0.2001],
+      [" dimension", 0.045],
+      [" part", 0.029]
+    ],
+    "The robot opened the door and stepped through into an": [
+      [" empty", 0.2482],
+      [" unfamiliar", 0.0669],
+      [" open", 0.0424],
+      [" unknown", 0.0412]
+    ],
+    "The robot opened the door and stepped through the doorway": [
+      [".", 0.2522],
+      [",", 0.2433],
+      [" into", 0.1343],
+      [" of", 0.0658]
+    ],
+    "The robot opened the door and stepped through the entrance": [
+      [" of", 0.3919],
+      [",", 0.2306],
+      [".", 0.169],
+      [" hall", 0.0538]
+    ],
+    "The robot opened the door and stepped through the threshold": [
+      [",", 0.4166],
+      [".", 0.2486],
+      [" of", 0.1313],
+      [" into", 0.0831]
+    ],
+    "The robot opened the door and stepped through the portal": [
+      [",", 0.2622],
+      [".", 0.2265],
+      [" into", 0.089],
+      [".\n", 0.0868]
+    ],
+    "The robot opened the door and walked in, its": [
+      [" bright", 0.2567],
+      [" mechanical", 0.1047],
+      [" metal", 0.0867],
+      [" shiny", 0.0497]
+    ],
+    "The robot opened the door and walked in, a": [
+      [" sleek", 0.0696],
+      [" bright", 0.0353],
+      [" gle", 0.0347],
+      [" shiny", 0.0317]
+    ],
+    "The robot opened the door and walked in, his": [
+      [" bright", 0.3321],
+      [" mechanical", 0.0865],
+      [" shiny", 0.0833],
+      [" metal", 0.0659]
+    ],
+    "The robot opened the door and walked in, the": [
+      [" bright", 0.1175],
+      [" sound", 0.0487],
+      [" soft", 0.036],
+      [" camera", 0.0319]
+    ],
+    "The robot opened the door and walked in. It": [
+      [" was", 0.6558],
+      [" moved", 0.083],
+      [" had", 0.0776],
+      [" looked", 0.0265]
+    ],
+    "The robot opened the door and walked in. The": [
+      [" robot", 0.1347],
+      [" room", 0.0474],
+      [" door", 0.0448],
+      [" lights", 0.0433]
+    ],
+    "The robot opened the door and walked in. He": [
+      [" was", 0.569],
+      [" had", 0.0964],
+      [" looked", 0.0332],
+      [" moved", 0.0235]
+    ],
+    "The robot opened the door and walked in. I": [
+      [" was", 0.3256],
+      [" stood", 0.0693],
+      [" couldn", 0.0638],
+      [" felt", 0.047]
+    ],
+    "The robot opened the door and walked in.\nThe": [
+      [" robot", 0.4332],
+      [" door", 0.048],
+      [" sun", 0.0109],
+      [" camera", 0.0108]
+    ],
+    "The robot opened the door and walked in.\nIt": [
+      [" was", 0.6453],
+      [" had", 0.0535],
+      [" moved", 0.042],
+      [" looked", 0.0414]
+    ],
+    "The robot opened the door and walked in.\nI": [
+      [" was", 0.1859],
+      [" walked", 0.0923],
+      [" think", 0.0445],
+      [" couldn", 0.0312]
+    ],
+    "The robot opened the door and walked in.\nA": [
+      [" robot", 0.0592],
+      [" man", 0.0532],
+      [" group", 0.0393],
+      [" human", 0.0341]
+    ],
+    "The robot opened the door and walked in\nThe": [
+      [" robot", 0.6164],
+      [" door", 0.0321],
+      [" room", 0.0143],
+      [" first", 0.0087]
+    ],
+    "The robot opened the door and walked in\nA": [
+      [" robot", 0.026],
+      [" new", 0.0245],
+      [" man", 0.021],
+      [" shiny", 0.0209]
+    ],
+    "The robot opened the door and walked in\nIt": [
+      [" was", 0.4875],
+      [" had", 0.0909],
+      [" moved", 0.0485],
+      [" walked", 0.0439]
+    ],
+    "The robot opened the door and walked in\nI": [
+      [" was", 0.2732],
+      [" walked", 0.0379],
+      [" watched", 0.0332],
+      ["'m", 0.0296]
+    ],
+    "The robot opened the door and walked into the room": [
+      [".", 0.4326],
+      [",", 0.348],
+      [".\n", 0.0587],
+      [" with", 0.0505]
+    ],
+    "The robot opened the door and walked into the house": [
+      [".", 0.4035],
+      [",", 0.3909],
+      [".\n", 0.0832],
+      [" with", 0.0284]
+    ],
+    "The robot opened the door and walked into the dark": [
+      [" room", 0.3158],
+      ["ened", 0.2861],
+      [",", 0.1031],
+      [" and", 0.0745]
+    ],
+    "The robot opened the door and walked into the kitchen": [
+      [".", 0.4222],
+      [",", 0.4051],
+      [".\n", 0.0713],
+      [" to", 0.0265]
+    ],
+    "The robot opened the door and walked into a room": [
+      [" filled", 0.5161],
+      [" that", 0.1185],
+      [".", 0.0907],
+      [" with", 0.0802]
+    ],
+    "The robot opened the door and walked into a dark": [
+      [" room", 0.4923],
+      [" and", 0.1349],
+      ["ened", 0.1106],
+      [",", 0.1062]
+    ],
+    "The robot opened the door and walked into a dim": [
+      ["ly", 0.9953],
+      [" room", 0.0016],
+      [",", 0.0008],
+      [" light", 0.0004]
+    ],
+    "The robot opened the door and walked into a bright": [
+      [",", 0.4568],
+      [" room", 0.1513],
+      [" and", 0.1425],
+      [" light", 0.067]
+    ],
+    "The robot opened the door and walked into an empty": [
+      [" room", 0.3866],
+      [" space", 0.0739],
+      [" office", 0.0528],
+      [" house", 0.0378]
+    ],
+    "The robot opened the door and walked into an old": [
+      [",", 0.2607],
+      [" warehouse", 0.0749],
+      [" mansion", 0.0444],
+      [" house", 0.0402]
+    ],
+    "The robot opened the door and walked into an abandoned": [
+      [" warehouse", 0.3302],
+      [" house", 0.1005],
+      [" building", 0.0988],
+      [" factory", 0.0611]
+    ],
+    "The robot opened the door and walked into an office": [
+      [" building", 0.2074],
+      [".", 0.1886],
+      [" filled", 0.1288],
+      [",", 0.1163]
+    ],
+    "The robot opened the door and walked into... (": [
+      ["wait", 0.1277],
+      ["no", 0.0408],
+      ["you", 0.0373],
+      ["d", 0.0313]
+    ],
+    "The robot opened the door and walked into... well": [
+      [",", 0.9732],
+      [" not", 0.01],
+      [" it", 0.0025],
+      [" into", 0.0016]
+    ],
+    "The robot opened the door and walked into... a": [
+      [" room", 0.0735],
+      [" library", 0.03],
+      [" kitchen", 0.0173],
+      [" garden", 0.0167]
+    ],
+    "The robot opened the door and walked into... the": [
+      [" kitchen", 0.1088],
+      [" library", 0.0348],
+      [" office", 0.0247],
+      [" party", 0.0188]
+    ],
+    "The robot opened the door and walked through it,": [
+      [" its", 0.3647],
+      [" a", 0.0584],
+      [" but", 0.0528],
+      [" the", 0.0239]
+    ],
+    "The robot opened the door and walked through it.": [
+      [" It", 0.3785],
+      [" The", 0.1059],
+      [" I", 0.0407],
+      [" He", 0.0351]
+    ],
+    "The robot opened the door and walked through it.\n": [
+      ["The", 0.2928],
+      ["It", 0.15],
+      ["A", 0.0519],
+      ["I", 0.0377]
+    ],
+    "The robot opened the door and walked through it into": [
+      [" the", 0.7318],
+      [" a", 0.1996],
+      [" an", 0.0095],
+      [" another", 0.0073]
+    ],
+    "The robot opened the door and walked through, its": [
+      [" bright", 0.1559],
+      [" mechanical", 0.136],
+      [" metal", 0.1039],
+      [" sensors", 0.0554]
+    ],
+    "The robot opened the door and walked through, a": [
+      [" sleek", 0.0448],
+      [" bright", 0.032],
+      [" mechanical", 0.0299],
+      [" gle", 0.0291]
+    ],
+    "The robot opened the door and walked through, his": [
+      [" bright", 0.2278],
+      [" mechanical", 0.1126],
+      [" metal", 0.0821],
+      [" shiny", 0.0743]
+    ],
+    "The robot opened the door and walked through, the": [
+      [" bright", 0.0985],
+      [" sound", 0.0427],
+      [" camera", 0.0391],
+      [" door", 0.0364]
+    ],
+    "The robot opened the door and walked through the entrance": [
+      [" of", 0.5039],
+      [",", 0.1716],
+      [" hall", 0.1204],
+      [".", 0.0958]
+    ],
+    "The robot opened the door and walked through the doorway": [
+      [".", 0.2542],
+      [",", 0.2487],
+      [" into", 0.0858],
+      [" of", 0.0723]
+    ],
+    "The robot opened the door and walked through the door": [
+      [",", 0.2066],
+      [".", 0.1792],
+      [".\n", 0.0804],
+      [" and", 0.073]
+    ],
+    "The robot opened the door and walked through the room": [
+      [",", 0.6158],
+      [".", 0.2118],
+      [" with", 0.0309],
+      [".\n", 0.0248]
+    ],
+    "The robot opened the door and walked through. It": [
+      [" was", 0.5965],
+      [" moved", 0.0923],
+      [" had", 0.0688],
+      [" looked", 0.0211]
+    ],
+    "The robot opened the door and walked through. The": [
+      [" robot", 0.1534],
+      [" door", 0.0775],
+      [" other", 0.0273],
+      [" camera", 0.027]
+    ],
+    "The robot opened the door and walked through. I": [
+      [" was", 0.2309],
+      [" followed", 0.0873],
+      [" watched", 0.084],
+      [" stood", 0.0651]
+    ],
+    "The robot opened the door and walked through. He": [
+      [" was", 0.4656],
+      [" had", 0.0871],
+      [" didn", 0.0314],
+      [" moved", 0.0271]
+    ],
+    "The robot opened the door and walked out into the": [
+      [" bright", 0.5996],
+      [" sunlight", 0.0213],
+      [" garden", 0.0198],
+      [" night", 0.0198]
+    ],
+    "The robot opened the door and walked out into a": [
+      [" bright", 0.3096],
+      [" beautiful", 0.0498],
+      [" world", 0.0377],
+      [" sunny", 0.0281]
+    ],
+    "The robot opened the door and walked out into bright": [
+      [" sunlight", 0.9307],
+      [" sunshine", 0.0215],
+      [",", 0.0126],
+      [" light", 0.0122]
+    ],
+    "The robot opened the door and walked out into sunlight": [
+      [".", 0.5177],
+      [",", 0.1988],
+      [".\n", 0.098],
+      ["\n", 0.045]
+    ],
+    "The robot opened the door and walked out of the": [
+      [" house", 0.1824],
+      [" room", 0.1667],
+      [" building", 0.1398],
+      [" office", 0.0315]
+    ],
+    "The robot opened the door and walked out of its": [
+      [" enclosure", 0.1434],
+      [" workshop", 0.0654],
+      [" charging", 0.058],
+      [" factory", 0.0435]
+    ],
+    "The robot opened the door and walked out of it": [
+      [",", 0.2872],
+      [".", 0.2685],
+      [".\n", 0.1091],
+      [" into", 0.062]
+    ],
+    "The robot opened the door and walked out of a": [
+      [" small", 0.0898],
+      [" building", 0.0522],
+      [" dark", 0.0421],
+      [" room", 0.0378]
+    ],
+    "The robot opened the door and walked out, its": [
+      [" bright", 0.1708],
+      [" mechanical", 0.1399],
+      [" metal", 0.1044],
+      [" shiny", 0.0593]
+    ],
+    "The robot opened the door and walked out, revealing": [
+      [" a", 0.6598],
+      [" the", 0.185],
+      [" its", 0.0319],
+      [" an", 0.0185]
+    ],
+    "The robot opened the door and walked out, a": [
+      [" sleek", 0.0478],
+      [" bright", 0.0315],
+      [" small", 0.0274],
+      [" large", 0.0252]
+    ],
+    "The robot opened the door and walked out, and": [
+      [" then", 0.1966],
+      [" the", 0.1563],
+      [" I", 0.062],
+      [" as", 0.0452]
+    ],
+    "The robot opened the door and walked out. It": [
+      [" was", 0.5928],
+      [" moved", 0.0682],
+      [" had", 0.063],
+      [" looked", 0.0314]
+    ],
+    "The robot opened the door and walked out. The": [
+      [" robot", 0.1453],
+      [" door", 0.0686],
+      [" sun", 0.056],
+      [" camera", 0.0236]
+    ],
+    "The robot opened the door and walked out. He": [
+      [" was", 0.4385],
+      [" had", 0.0724],
+      [" looked", 0.0402],
+      [" stretched", 0.0389]
+    ],
+    "The robot opened the door and walked out. I": [
+      [" was", 0.2254],
+      [" followed", 0.0918],
+      [" watched", 0.0789],
+      [" couldn", 0.0536]
+    ],
+    "The robot opened the door and led the way into": [
+      [" the", 0.8507],
+      [" a", 0.1163],
+      [" an", 0.0062],
+      ["...", 0.0035]
+    ],
+    "The robot opened the door and led the way to": [
+      [" the", 0.6924],
+      [" a", 0.2556],
+      [" an", 0.0096],
+      [" its", 0.0047]
+    ],
+    "The robot opened the door and led the way through": [
+      [" the", 0.8524],
+      [" a", 0.1133],
+      [" to", 0.0098],
+      [".", 0.0029]
+    ],
+    "The robot opened the door and led the way,": [
+      [" its", 0.5608],
+      [" be", 0.0385],
+      [" a", 0.0368],
+      [" his", 0.026]
+    ],
+    "The robot opened the door and led the group into": [
+      [" the", 0.7056],
+      [" a", 0.2747],
+      [" an", 0.0083],
+      [" its", 0.0013]
+    ],
+    "The robot opened the door and led the group of": [
+      [" humans", 0.0857],
+      [" tourists", 0.075],
+      [" children", 0.0695],
+      [" people", 0.0637]
+    ],
+    "The robot opened the door and led the group through": [
+      [" the", 0.6115],
+      [" a", 0.2784],
+      [" to", 0.0426],
+      [" it", 0.0305]
+    ],
+    "The robot opened the door and led the group to": [
+      [" the", 0.4907],
+      [" a", 0.4592],
+      [" an", 0.0197],
+      [" their", 0.015]
+    ],
+    "The robot opened the door and led the team into": [
+      [" the", 0.754],
+      [" a", 0.224],
+      [" an", 0.0086],
+      [" their", 0.0016]
+    ],
+    "The robot opened the door and led the team through": [
+      [" the", 0.581],
+      [" a", 0.3084],
+      [" to", 0.06],
+      [" it", 0.0193]
+    ],
+    "The robot opened the door and led the team to": [
+      [" the", 0.5251],
+      [" a", 0.4152],
+      [" an", 0.0239],
+      [" their", 0.0191]
+    ],
+    "The robot opened the door and led the team of": [
+      [" scientists", 0.2623],
+      [" explor", 0.1016],
+      [" archae", 0.0647],
+      [" researchers", 0.0414]
+    ],
+    "The robot opened the door and led the two humans": [
+      [" into", 0.4112],
+      [" inside", 0.2446],
+      [" through", 0.0927],
+      [",", 0.0902]
+    ],
+    "The robot opened the door and led the two men": [
+      [" into", 0.5419],
+      [" to", 0.1064],
+      [" in", 0.0894],
+      [" inside", 0.0794]
+    ],
+    "The robot opened the door and led the two women": [
+      [" into", 0.4693],
+      [" to", 0.1236],
+      [" through", 0.1086],
+      [" in", 0.0651]
+    ],
+    "The robot opened the door and led the two visitors": [
+      [" into", 0.58],
+      [" to", 0.1928],
+      [" through", 0.0666],
+      [",", 0.048]
+    ],
+    "The robot opened the door and led me to a": [
+      [" room", 0.1633],
+      [" large", 0.1263],
+      [" small", 0.1222],
+      [" dim", 0.029]
+    ],
+    "The robot opened the door and led me to the": [
+      [" conference", 0.0463],
+      [" room", 0.0461],
+      [" laboratory", 0.0413],
+      [" main", 0.0293]
+    ],
+    "The robot opened the door and led me to an": [
+      [" underground", 0.1976],
+      [" empty", 0.1811],
+      [" old", 0.045],
+      [" area", 0.0409]
+    ],
+    "The robot opened the door and led me to my": [
+      [" new", 0.1981],
+      [" room", 0.0939],
+      [" first", 0.0617],
+      [" seat", 0.0578]
+    ],
+    "The robot opened the door and led me into the": [
+      [" room", 0.1279],
+      [" dim", 0.0475],
+      [" dark", 0.0453],
+      [" lab", 0.0358]
+    ],
+    "The robot opened the door and led me into a": [
+      [" room", 0.1565],
+      [" dim", 0.0827],
+      [" large", 0.0706],
+      [" vast", 0.054]
+    ],
+    "The robot opened the door and led me into an": [
+      [" empty", 0.173],
+      [" underground", 0.142],
+      [" abandoned", 0.0921],
+      [" old", 0.0705]
+    ],
+    "The robot opened the door and led me into...": [
+      [" a", 0.1234],
+      [" well", 0.1131],
+      ["a", 0.0714],
+      ["well", 0.0711]
+    ],
+    "The robot opened the door and led me through the": [
+      [" dark", 0.1085],
+      [" winding", 0.0536],
+      [" dim", 0.0424],
+      [" maze", 0.0418]
+    ],
+    "The robot opened the door and led me through a": [
+      [" winding", 0.1896],
+      [" maze", 0.1593],
+      [" series", 0.1021],
+      [" long", 0.1009]
+    ],
+    "The robot opened the door and led me through to": [
+      [" the", 0.6169],
+      [" a", 0.3628],
+      [" an", 0.0047],
+      [" another", 0.003]
+    ],
+    "The robot opened the door and led me through it": [
+      [".", 0.3724],
+      [",", 0.2304],
+      [" into", 0.1204],
+      [".\n", 0.0867]
+    ],
+    "The robot opened the door and led me inside.": [
+      [" I", 0.3569],
+      [" It", 0.2456],
+      [" The", 0.1845],
+      [" As", 0.0601]
+    ],
+    "The robot opened the door and led me inside,": [
+      [" its", 0.5135],
+      [" a", 0.086],
+      [" revealing", 0.0612],
+      [" where", 0.0484]
+    ],
+    "The robot opened the door and led me inside.\n": [
+      ["I", 0.2455],
+      ["The", 0.2143],
+      ["It", 0.0973],
+      ["As", 0.0755]
+    ],
+    "The robot opened the door and led me inside to": [
+      [" a", 0.5552],
+      [" the", 0.2805],
+      [" meet", 0.0555],
+      [" an", 0.0178]
+    ],
+    "The robot opened the door and led us into the": [
+      [" room", 0.0768],
+      [" dark", 0.0405],
+      [" dim", 0.0346],
+      [" lab", 0.0286]
+    ],
+    "The robot opened the door and led us into a": [
+      [" room", 0.1048],
+      [" large", 0.0874],
+      [" dim", 0.0727],
+      [" vast", 0.059]
+    ],
+    "The robot opened the door and led us into an": [
+      [" underground", 0.1507],
+      [" empty", 0.1184],
+      [" abandoned", 0.0702],
+      [" old", 0.0696]
+    ],
+    "The robot opened the door and led us into our": [
+      [" new", 0.2209],
+      [" hotel", 0.0663],
+      [" home", 0.0546],
+      [" first", 0.052]
+    ],
+    "The robot opened the door and led us to a": [
+      [" large", 0.1502],
+      [" room", 0.1128],
+      [" small", 0.1006],
+      [" beautiful", 0.0432]
+    ],
+    "The robot opened the door and led us to the": [
+      [" main", 0.0364],
+      [" laboratory", 0.0352],
+      [" room", 0.0347],
+      [" conference", 0.0339]
+    ],
+    "The robot opened the door and led us to an": [
+      [" underground", 0.2793],
+      [" empty", 0.1182],
+      [" area", 0.0501],
+      [" old", 0.0397]
+    ],
+    "The robot opened the door and led us to our": [
+      [" seats", 0.1245],
+      [" table", 0.077],
+      [" room", 0.0755],
+      [" quarters", 0.0475]
+    ],
+    "The robot opened the door and led us through the": [
+      [" dark", 0.0912],
+      [" winding", 0.086],
+      [" maze", 0.0424],
+      [" entrance", 0.0287]
+    ],
+    "The robot opened the door and led us through a": [
+      [" winding", 0.2122],
+      [" maze", 0.1443],
+      [" long", 0.1014],
+      [" series", 0.0972]
+    ],
+    "The robot opened the door and led us through to": [
+      [" the", 0.6159],
+      [" a", 0.361],
+      [" an", 0.0054],
+      [" our", 0.0046]
+    ],
+    "The robot opened the door and led us through it": [
+      [".", 0.3533],
+      [",", 0.2162],
+      [" into", 0.1452],
+      [".\n", 0.0885]
+    ],
+    "The robot opened the door and led us inside.": [
+      [" We", 0.2502],
+      [" It", 0.2266],
+      [" The", 0.2096],
+      [" As", 0.0714]
+    ],
+    "The robot opened the door and led us inside,": [
+      [" its", 0.4167],
+      [" revealing", 0.1107],
+      [" a", 0.0955],
+      [" where", 0.066]
+    ],
+    "The robot opened the door and led us inside.\n": [
+      ["The", 0.2958],
+      ["As", 0.0876],
+      ["It", 0.0864],
+      ["We", 0.0861]
+    ],
+    "The robot opened the door and led us inside to": [
+      [" a", 0.5951],
+      [" the", 0.2741],
+      [" our", 0.029],
+      [" meet", 0.0261]
+    ],
+    "The robot opened the door and led him into the": [
+      [" room", 0.1363],
+      [" dim", 0.0494],
+      [" dark", 0.045],
+      [" house", 0.0309]
+    ],
+    "The robot opened the door and led him into a": [
+      [" room", 0.1515],
+      [" large", 0.1061],
+      [" dim", 0.0765],
+      [" small", 0.0543]
+    ],
+    "The robot opened the door and led him into his": [
+      [" home", 0.1353],
+      [" new", 0.1294],
+      [" own", 0.0883],
+      [" office", 0.0672]
+    ],
+    "The robot opened the door and led him into an": [
+      [" empty", 0.1765],
+      [" underground", 0.1278],
+      [" abandoned", 0.0706],
+      [" old", 0.0688]
+    ],
+    "The robot opened the door and led him to a": [
+      [" large", 0.1674],
+      [" room", 0.1639],
+      [" small", 0.1134],
+      [" vast", 0.0249]
+    ],
+    "The robot opened the door and led him to the": [
+      [" room", 0.0583],
+      [" laboratory", 0.0367],
+      [" conference", 0.0306],
+      [" secret", 0.0199]
+    ],
+    "The robot opened the door and led him to his": [
+      [" new", 0.1096],
+      [" room", 0.0674],
+      [" office", 0.0587],
+      [" favorite", 0.0531]
+    ],
+    "The robot opened the door and led him to an": [
+      [" underground", 0.1917],
+      [" empty", 0.1639],
+      [" old", 0.0541],
+      [" area", 0.0384]
+    ],
+    "The robot opened the door and led him through the": [
+      [" dark", 0.096],
+      [" winding", 0.0787],
+      [" maze", 0.0392],
+      [" entrance", 0.0305]
+    ],
+    "The robot opened the door and led him through a": [
+      [" winding", 0.1628],
+      [" maze", 0.1481],
+      [" series", 0.1229],
+      [" long", 0.1131]
+    ],
+    "The robot opened the door and led him through to": [
+      [" the", 0.6718],
+      [" a", 0.2997],
+      [" another", 0.0071],
+      [" an", 0.0052]
+    ],
+    "The robot opened the door and led him through it": [
+      [".", 0.3771],
+      [",", 0.1834],
+      [".\n", 0.134],
+      [" into", 0.1107]
+    ],
+    "The robot opened the door and led him in.": [
+      [" The", 0.2585],
+      [" He", 0.1465],
+      [" It", 0.0944],
+      [" \"", 0.0554]
+    ],
+    "The robot opened the door and led him in,": [
+      [" its", 0.3251],
+      [" the", 0.0981],
+      [" a", 0.0704],
+      [" revealing", 0.0474]
+    ],
+    "The robot opened the door and led him in.\n": [
+      ["The", 0.2378],
+      ["He", 0.1083],
+      ["As", 0.0608],
+      ["\"", 0.0507]
+    ],
+    "The robot opened the door and led him in with": [
+      [" a", 0.8349],
+      [" its", 0.0526],
+      [" an", 0.035],
+      [" his", 0.0205]
+    ],
+    "The robot opened the door and let the human in": [
+      [".", 0.5009],
+      [".\n", 0.2718],
+      [",", 0.1319],
+      ["\n", 0.0277]
+    ],
+    "The robot opened the door and let the human walk": [
+      [" in", 0.5352],
+      [" through", 0.3677],
+      [" out", 0.0362],
+      [" into", 0.0278]
+    ],
+    "The robot opened the door and let the human through": [
+      [".", 0.5084],
+      [",", 0.1828],
+      [".\n", 0.1531],
+      [" it", 0.0366]
+    ],
+    "The robot opened the door and let the human out": [
+      [".", 0.4366],
+      [",", 0.1738],
+      [".\n", 0.1717],
+      [" of", 0.08]
+    ],
+    "The robot opened the door and let the two humans": [
+      [" in", 0.2877],
+      [" walk", 0.2599],
+      [" pass", 0.1087],
+      [" through", 0.0819]
+    ],
+    "The robot opened the door and let the two men": [
+      [" in", 0.4743],
+      [" walk", 0.1861],
+      [" enter", 0.11],
+      [" out", 0.0382]
+    ],
+    "The robot opened the door and let the two women": [
+      [" walk", 0.3567],
+      [" in", 0.3093],
+      [" through", 0.0583],
+      [" enter", 0.0535]
+    ],
+    "The robot opened the door and let the two people": [
+      [" in", 0.4153],
+      [" walk", 0.1985],
+      [" through", 0.1286],
+      [" pass", 0.0678]
+    ],
+    "The robot opened the door and let the man in": [
+      [".", 0.6028],
+      [".\n", 0.1994],
+      [",", 0.1358],
+      [".\n\n", 0.0168]
+    ],
+    "The robot opened the door and let the man walk": [
+      [" in", 0.6812],
+      [" through", 0.1736],
+      [" into", 0.0786],
+      [" out", 0.0341]
+    ],
+    "The robot opened the door and let the man enter": [
+      [".", 0.3992],
+      [" the", 0.1772],
+      [".\n", 0.1546],
+      [" a", 0.0918]
+    ],
+    "The robot opened the door and let the man through": [
+      [".", 0.5382],
+      [",", 0.1672],
+      [".\n", 0.1382],
+      [" it", 0.0294]
+    ],
+    "The robot opened the door and let the group of": [
+      [" people", 0.1224],
+      [" friends", 0.1047],
+      [" humans", 0.0643],
+      [" tourists", 0.0629]
+    ],
+    "The robot opened the door and let the group in": [
+      [".", 0.4762],
+      [",", 0.2591],
+      [".\n", 0.1636],
+      [" with", 0.0292]
+    ],
+    "The robot opened the door and let the group pass": [
+      [" through", 0.4497],
+      [".", 0.2115],
+      [",", 0.1274],
+      [" into", 0.0889]
+    ],
+    "The robot opened the door and let the group enter": [
+      [".", 0.3026],
+      [" the", 0.2514],
+      [" a", 0.1669],
+      [".\n", 0.0973]
+    ],
+    "The robot opened the door and let me in.": [
+      [" I", 0.3749],
+      [" It", 0.286],
+      [" The", 0.0393],
+      [" Not", 0.0311]
+    ],
+    "The robot opened the door and let me in.\n": [
+      ["I", 0.2778],
+      ["It", 0.1482],
+      ["The", 0.1429],
+      ["A", 0.0292]
+    ],
+    "The robot opened the door and let me in,": [
+      [" its", 0.4153],
+      [" a", 0.0763],
+      [" but", 0.0384],
+      [" be", 0.0373]
+    ],
+    "The robot opened the door and let me in\n": [
+      ["I", 0.1898],
+      ["The", 0.1245],
+      ["It", 0.0951],
+      ["A", 0.0782]
+    ],
+    "The robot opened the door and let me out of": [
+      [" the", 0.8428],
+      [" my", 0.1048],
+      [" a", 0.013],
+      [" jail", 0.0081]
+    ],
+    "The robot opened the door and let me out.": [
+      [" I", 0.5004],
+      [" It", 0.1625],
+      [" The", 0.038],
+      [" Not", 0.0247]
+    ],
+    "The robot opened the door and let me out into": [
+      [" the", 0.8841],
+      [" a", 0.0987],
+      [" my", 0.0025],
+      [" freedom", 0.0023]
+    ],
+    "The robot opened the door and let me out.\n": [
+      ["I", 0.3081],
+      ["The", 0.1282],
+      ["It", 0.118],
+      ["As", 0.024]
+    ],
+    "The robot opened the door and let me through.": [
+      [" I", 0.4589],
+      [" It", 0.2236],
+      [" As", 0.0564],
+      [" The", 0.0541]
+    ],
+    "The robot opened the door and let me through,": [
+      [" its", 0.4186],
+      [" a", 0.0753],
+      [" be", 0.0445],
+      [" and", 0.0366]
+    ],
+    "The robot opened the door and let me through to": [
+      [" the", 0.8469],
+      [" a", 0.0557],
+      [" my", 0.0209],
+      ["...", 0.006]
+    ],
+    "The robot opened the door and let me through.\n": [
+      ["I", 0.2784],
+      ["The", 0.1539],
+      ["It", 0.1145],
+      ["As", 0.041]
+    ],
+    "The robot opened the door and let me pass.": [
+      [" I", 0.4699],
+      [" It", 0.1962],
+      [" As", 0.0475],
+      [" The", 0.0372]
+    ],
+    "The robot opened the door and let me pass,": [
+      [" its", 0.4411],
+      [" but", 0.0566],
+      [" and", 0.0489],
+      [" a", 0.0487]
+    ],
+    "The robot opened the door and let me pass through": [
+      [".", 0.2758],
+      [" it", 0.2429],
+      [" into", 0.1376],
+      [" to", 0.0794]
+    ],
+    "The robot opened the door and let me pass.\n": [
+      ["I", 0.2567],
+      ["The", 0.1515],
+      ["It", 0.0905],
+      ["A", 0.035]
+    ],
+    "The robot opened the door and let us in.": [
+      [" It", 0.334],
+      [" We", 0.2241],
+      [" I", 0.0665],
+      [" The", 0.0637]
+    ],
+    "The robot opened the door and let us in.\n": [
+      ["The", 0.2229],
+      ["It", 0.1461],
+      ["We", 0.1053],
+      ["I", 0.0867]
+    ],
+    "The robot opened the door and let us in,": [
+      [" its", 0.3847],
+      [" a", 0.0617],
+      [" be", 0.0523],
+      [" and", 0.0414]
+    ],
+    "The robot opened the door and let us in\n": [
+      ["The", 0.157],
+      ["We", 0.0877],
+      ["A", 0.0805],
+      ["It", 0.078]
+    ],
+    "The robot opened the door and let us out of": [
+      [" the", 0.9158],
+      [" our", 0.0494],
+      [" a", 0.0081],
+      [" jail", 0.0033]
+    ],
+    "The robot opened the door and let us out.": [
+      [" We", 0.3179],
+      [" It", 0.1662],
+      [" I", 0.0951],
+      [" The", 0.072]
+    ],
+    "The robot opened the door and let us out.\n": [
+      ["The", 0.2262],
+      ["We", 0.1266],
+      ["It", 0.1079],
+      ["I", 0.0774]
+    ],
+    "The robot opened the door and let us out,": [
+      [" its", 0.1761],
+      [" and", 0.0852],
+      [" allowing", 0.0825],
+      [" but", 0.081]
+    ],
+    "The robot opened the door and let us through.": [
+      [" We", 0.2912],
+      [" It", 0.236],
+      [" The", 0.0795],
+      [" As", 0.0753]
+    ],
+    "The robot opened the door and let us through,": [
+      [" its", 0.2944],
+      [" a", 0.0615],
+      [" revealing", 0.0549],
+      [" allowing", 0.0534]
+    ],
+    "The robot opened the door and let us through to": [
+      [" the", 0.845],
+      [" a", 0.087],
+      [" our", 0.0151],
+      [" an", 0.0048]
+    ],
+    "The robot opened the door and let us through.\n": [
+      ["The", 0.212],
+      ["We", 0.1129],
+      ["It", 0.1062],
+      ["I", 0.0799]
+    ],
+    "The robot opened the door and let us into the": [
+      [" room", 0.124],
+      [" dark", 0.0411],
+      [" house", 0.0385],
+      [" dim", 0.0312]
+    ],
+    "The robot opened the door and let us into a": [
+      [" room", 0.1237],
+      [" large", 0.0758],
+      [" dim", 0.0685],
+      [" small", 0.054]
+    ],
+    "The robot opened the door and let us into our": [
+      [" new", 0.3265],
+      [" home", 0.0724],
+      [" hotel", 0.054],
+      [" room", 0.0338]
+    ],
+    "The robot opened the door and let us into an": [
+      [" empty", 0.1871],
+      [" old", 0.1068],
+      [" abandoned", 0.0734],
+      [" underground", 0.0728]
+    ],
+    "The robot opened the door and let in a blast": [
+      [" of", 0.9982],
+      [" furnace", 0.0004],
+      [" from", 0.0002],
+      ["\n", 0.0001]
+    ],
+    "The robot opened the door and let in a warm": [
+      [",", 0.2705],
+      [" light", 0.1891],
+      [" breeze", 0.1477],
+      [" beam", 0.0798]
+    ],
+    "The robot opened the door and let in a bright": [
+      [" light", 0.3519],
+      [" beam", 0.2195],
+      [",", 0.211],
+      [" ray", 0.0384]
+    ],
+    "The robot opened the door and let in a cold": [
+      [" blast", 0.2359],
+      [" breeze", 0.2132],
+      [" gust", 0.1644],
+      [" draft", 0.1017]
+    ],
+    "The robot opened the door and let in the cold": [
+      [" air", 0.3374],
+      [",", 0.2223],
+      [" winter", 0.1111],
+      [" wind", 0.0773]
+    ],
+    "The robot opened the door and let in the warm": [
+      [" sunlight", 0.5464],
+      [" light", 0.1184],
+      [",", 0.0917],
+      [" sunshine", 0.0667]
+    ],
+    "The robot opened the door and let in the fresh": [
+      [" air", 0.7541],
+      [" mountain", 0.0892],
+      [",", 0.0285],
+      [" breeze", 0.0191]
+    ],
+    "The robot opened the door and let in the bright": [
+      [" sunlight", 0.7223],
+      [" light", 0.1166],
+      [",", 0.0597],
+      [" sunshine", 0.0198]
+    ],
+    "The robot opened the door and let in some fresh": [
+      [" air", 0.9689],
+      [",", 0.0063],
+      [" mountain", 0.0047],
+      [" cool", 0.001]
+    ],
+    "The robot opened the door and let in some warm": [
+      [" sunlight", 0.4171],
+      [" air", 0.2632],
+      [",", 0.1382],
+      [" light", 0.1019]
+    ],
+    "The robot opened the door and let in some light": [
+      [",", 0.3856],
+      [".", 0.3222],
+      [" into", 0.0506],
+      [".\n", 0.0498]
+    ],
+    "The robot opened the door and let in some cool": [
+      [" air", 0.4873],
+      [",", 0.3092],
+      [" breeze", 0.0663],
+      [" fresh", 0.0231]
+    ],
+    "The robot opened the door and let in two men": [
+      [",", 0.265],
+      [" who", 0.2129],
+      [" in", 0.1385],
+      [".", 0.1364]
+    ],
+    "The robot opened the door and let in two people": [
+      [",", 0.2965],
+      [".", 0.2041],
+      [" who", 0.1774],
+      [".\n", 0.0448]
+    ],
+    "The robot opened the door and let in two humans": [
+      [",", 0.3805],
+      [".", 0.2269],
+      [" who", 0.1343],
+      [".\n", 0.0663]
+    ],
+    "The robot opened the door and let in two young": [
+      [" girls", 0.2888],
+      [" women", 0.0848],
+      [" men", 0.0776],
+      [" children", 0.0712]
+    ]
+  }
+}
