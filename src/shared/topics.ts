@@ -1,4 +1,4 @@
-export type Topic = { title: string; about: string; path?: string };
+export type Topic = { title: string; about: string; path: string };
 
 export const LEVELS: { name: string; about: string; topics: Topic[] }[] = [
   {
@@ -68,19 +68,41 @@ export const LEVELS: { name: string; about: string; topics: Topic[] }[] = [
     name: "Advanced",
     about: "What makes models fast, small and well-behaved.",
     topics: [
-      { title: "Transformer", about: "All the parts of a model and how they fit together." },
-      { title: "KV cache", about: "Why the first word takes longer than the next ones." },
-      { title: "Quantization", about: "How a large model fits on a small computer." },
-      { title: "LoRA", about: "How to train a model by changing only a few numbers." },
-      { title: "Learning from feedback", about: "How a model learns what people prefer." },
-      { title: "Mixture of experts", about: "Why a model does not always use all of its parts." },
+      {
+        title: "Transformer",
+        about: "All the parts of a model and how they fit together.",
+        path: "/transformer/",
+      },
+      {
+        title: "KV cache",
+        about: "Why the first word takes longer than the next ones.",
+        path: "/kv-cache/",
+      },
+      {
+        title: "Quantization",
+        about: "How a large model fits on a small computer.",
+        path: "/quantization/",
+      },
+      {
+        title: "LoRA",
+        about: "How to train a model by changing only a few numbers.",
+        path: "/lora/",
+      },
+      {
+        title: "Learning from feedback",
+        about: "How a model learns what people prefer.",
+        path: "/feedback/",
+      },
+      {
+        title: "Mixture of experts",
+        about: "Why a model does not always use all of its parts.",
+        path: "/experts/",
+      },
     ],
   },
 ];
 
-export const READY = LEVELS.flatMap(({ topics }) => topics).filter(
-  (topic): topic is Topic & { path: string } => Boolean(topic.path),
-);
+export const TOPICS = LEVELS.flatMap(({ topics }) => topics);
 
 /** For example "Basic 2: Next word" */
 export function describePlace(path: string): string {

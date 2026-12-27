@@ -1,0 +1,36 @@
+{
+  "model": {
+    "layers": 28,
+    "heads": 24,
+    "cacheHeads": 8,
+    "headSize": 128,
+    "width": 3072,
+    "inner": 8192,
+    "words": 128256,
+    "parameters": 3212749888,
+    "quantization": "Q4_K_M",
+    "bytes": 2019393189
+  },
+  "runs": [
+    {
+      "first": { "tokens": 104, "read": 433, "perToken": 38.4 },
+      "again": { "tokens": 106, "read": 96, "perToken": 42.0 }
+    },
+    {
+      "first": { "tokens": 464, "read": 1744, "perToken": 42.8 },
+      "again": { "tokens": 466, "read": 91, "perToken": 40.3 }
+    },
+    {
+      "first": { "tokens": 914, "read": 3494, "perToken": 41.8 },
+      "again": { "tokens": 916, "read": 94, "perToken": 41.1 }
+    },
+    {
+      "first": { "tokens": 1814, "read": 6977, "perToken": 52.0 },
+      "again": { "tokens": 1816, "read": 106, "perToken": 46.0 }
+    },
+    {
+      "first": { "tokens": 3614, "read": 16896, "perToken": 61.6 },
+      "again": { "tokens": 3616, "read": 135, "perToken": 58.3 }
+    }
+  ]
+}

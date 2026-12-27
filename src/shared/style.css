@@ -337,11 +337,6 @@ a.topic:hover span {
   text-underline-offset: 0.25em;
 }
 
-.planned {
-  border-style: dashed;
-  background: none;
-}
-
 /* Tokens */
 .pieces {
   overflow-wrap: anywhere;
@@ -1121,6 +1116,81 @@ pre.wrapped {
   inset-block: 0;
   border-radius: inherit;
   background: light-dark(#7385d6, #c6d2ff);
+}
+
+/* Transformer */
+.tower {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.tower button {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--soft);
+  color: var(--strong);
+  font: inherit;
+  cursor: pointer;
+}
+
+.tower button:hover,
+.tower button[aria-pressed="true"] {
+  border-color: var(--link);
+}
+
+.tower button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.tower .repeated {
+  margin-left: 0.5rem;
+  padding-left: 1rem;
+  border-left: 4px solid #ffb454;
+}
+
+/* KV cache */
+.stage.words {
+  align-items: center;
+  align-content: center;
+}
+
+.flow .kept {
+  border: 2px solid var(--good);
+}
+
+.flow .again {
+  border: 2px solid var(--line-1);
+}
+
+/* LoRA */
+.tables {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem;
+  min-height: 11rem;
+  margin-top: 1.4rem;
+}
+
+.table-full {
+  display: grid;
+  place-items: center;
+  width: 10rem;
+  height: 10rem;
+  background: #c6d2ff;
+  color: #1a2340;
+}
+
+.table-tall {
+  height: 10rem;
+  background: #ffb454;
+}
+
+.table-wide {
+  width: 10rem;
+  background: #ffb454;
 }
 
 /* Interview */

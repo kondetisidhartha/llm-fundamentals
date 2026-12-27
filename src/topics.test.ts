@@ -8,7 +8,7 @@ import { findNeighbours, findSharedWords, getSimilarity } from "./embeddings/sim
 import nextWord from "./next-word/recorded.json";
 import { applyTemperature, applyTopP, countFollowers, draw } from "./next-word/sampling";
 import { checkAnswer, getAnswer, makePrompt, PART_NAMES, type PartName } from "./prompts/checks";
-import { READY } from "./shared/topics";
+import { TOPICS } from "./shared/topics";
 import { loadTokenizer } from "./tokens/tokenizer";
 
 const CHOICES = [
@@ -133,5 +133,5 @@ describe("prompts", () => {
 
 test("every topic has its own page", async () => {
   const { existsSync } = await import("node:fs");
-  for (const { path } of READY) expect(existsSync(`.${path}index.html`), path).toBe(true);
+  for (const { path } of TOPICS) expect(existsSync(`.${path}index.html`), path).toBe(true);
 });
