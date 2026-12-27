@@ -28,20 +28,12 @@ export function HomePage() {
             <ul className="topics">
               {topics.map(({ title, about, path }, index) => (
                 <li key={title}>
-                  {path ? (
-                    <a className="topic card" href={path}>
-                      <small>{index + 1}</small>
-                      <h3>{title}</h3>
-                      <p>{about}</p>
-                      <span>Start</span>
-                    </a>
-                  ) : (
-                    <div className="topic card planned">
-                      <small>Planned</small>
-                      <h3>{title}</h3>
-                      <p>{about}</p>
-                    </div>
-                  )}
+                  <a className="topic card" href={path}>
+                    <small>{index + 1}</small>
+                    <h3>{title}</h3>
+                    <p>{about}</p>
+                    <span>Start</span>
+                  </a>
                 </li>
               ))}
             </ul>

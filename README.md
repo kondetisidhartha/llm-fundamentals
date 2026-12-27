@@ -2,7 +2,7 @@
 
 Play with the ideas behind large language models instead of only reading about them.
 
-The start page lists the topics in three levels: Basic, Intermediate and Advanced. Basic and Intermediate are ready.
+The start page lists 17 topics in three levels: Basic, Intermediate and Advanced.
 Every topic has the same order: a short explanation, things to try, interview questions and a Python example.
 
 | Basic              | What you can try                                                      |
@@ -21,6 +21,15 @@ Every topic has the same order: a short explanation, things to try, interview qu
 | **RAG**              | Compare answers with and without documents, cut a text into chunks             |
 | **Tools and agents** | Follow an agent step by step and see how a check in code stops a wrong answer  |
 | **Evaluation**       | Compare two prompts, test a model as a judge, see how many test cases you need |
+
+| Advanced                   | What you can try                                                  |
+| -------------------------- | ----------------------------------------------------------------- |
+| **Transformer**            | Look at the parts of a model, follow one word through all layers  |
+| **KV cache**               | Write with and without a cache, see measured waiting times        |
+| **Quantization**           | Squeeze a model until it breaks, see which models fit on a laptop |
+| **LoRA**                   | Switch small adapters on and off                                  |
+| **Learning from feedback** | Vote for better names, and see how a model tricks a judge         |
+| **Mixture of experts**     | Train a team of experts and see who does the work                 |
 
 Built with React and TypeScript. Everything runs in the browser, without a server or an API key.
 
@@ -58,7 +67,7 @@ python/record/   Records the predictions, embeddings and answers
 
 ## Real data
 
-The predictions, tool calls and answers were recorded with Llama 3.2 (3B) in [Ollama](https://ollama.com), the embeddings
+The predictions, tool calls, waiting times and answers were recorded with Llama 3.2 (3B) in [Ollama](https://ollama.com), the embeddings
 and the attention with [bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5). To record them again, start Ollama and run the
 scripts in `python/record/`.
 

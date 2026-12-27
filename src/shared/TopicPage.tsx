@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Interview, type Question } from "./Interview";
 import { Footer, Header } from "./Layout";
-import { describePlace, READY } from "./topics";
+import { describePlace, TOPICS } from "./topics";
 
 type Section = { id: string; label: string; title: string; content: ReactNode };
 
@@ -19,8 +19,8 @@ type Props = {
 /** Every topic has the same order: explanation, things to try, interview questions and Python. */
 export function TopicPage(props: Props) {
   const { path, headline, headlineText, lead, questions, code, project } = props;
-  const place = READY.findIndex((topic) => topic.path === path);
-  const [previous, next] = [READY[place - 1], READY[place + 1]];
+  const place = TOPICS.findIndex((topic) => topic.path === path);
+  const [previous, next] = [TOPICS[place - 1], TOPICS[place + 1]];
   const interview: Section = {
     id: "interview",
     label: "Interview",

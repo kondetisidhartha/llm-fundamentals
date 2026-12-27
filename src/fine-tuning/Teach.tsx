@@ -3,8 +3,9 @@ import { Chart } from "../shared/Chart";
 import { Choices } from "../shared/Choices";
 import { Slider } from "../shared/Slider";
 import { createModel, write } from "../training/model";
+import { preTrain } from "../training/data";
 import { createRandom } from "../training/random";
-import { fineTune, preTrain, STEPS, TOPICS, type TopicName } from "./experiment";
+import { fineTune, STEPS, TOPICS, type TopicName } from "./experiment";
 
 export function Teach() {
   const [topic, setTopic] = useState<TopicName>("regions");
